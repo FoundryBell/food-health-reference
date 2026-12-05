@@ -11,8 +11,10 @@ This is a **reference archive, not a product**. It is deliberately separate from
 - `reports/academics-and-app-reviewers-2026-12-05.md` (+ `-part2.md`, `-synthesis-2026-12-05.md`) — academic and food-science voices, food-app reviewers and tool users, non-English scenes, and the official accounts of the scanner apps themselves.
 - `reports/health-apps-market-report-2026-11-20.md` — market report on 20+ food ingredient health apps (Yuka, Open Food Facts, EWG, Fooducate, Think Dirty, ZOE, MyFitnessPal, Bobby Approved and more): histories, growth, business models and funnels, how they aggregate ingredient-risk data and score products, and the barcode / data architecture underneath.
 - `reports/health-apps-key-figures-2026-11-20.md` — key figures from that report.
+- `reports/field-guide-62-accounts-2026-12-05.md` — the 62-account Food Health Creator Field Guide as supplied in the "Map AI food health influencers" chat: the accounts to open first (3DBioScience, Ahmed Ai health, InsideBody Lab 1), the four AI formats, the campaign taxonomy, the full non-English sweep, and the Maldita synthetic-network investigation — preserved verbatim, with provenance, hard-link verification outcomes and the known inconsistencies flagged at the top. This is the material that grew the live database from 20 to 53 accounts.
 - `data/accounts-index.csv` — index extracted from the account tables in the reports (74 rows): name, section, details as reported, source report. The reports are the source of truth; this CSV is a finding aid.
 - `data/apps-index.csv` — index extracted from the apps report tables (30 rows).
+- `data/field-guide-index.csv` — index of the Field Guide's named accounts (28 rows: the 11 accounts to open first plus the 17 non-English experts, with region and description as supplied). The full 62 entries live in the Field Guide report itself.
 - `taxonomy.md` — Taxonomy A–F for health-food social content, verbatim from the social accounts report §7.1.
 
 ## Reading rules
