@@ -1,0 +1,26 @@
+# Food Health Reference Archive
+
+Private reference archive for Foundry Bell research on food, ingredients and health content online. Created 2026-12-05.
+
+This is a **reference archive, not a product**. It is deliberately separate from the `ingredient-lookup` app and from the 530,805-row product database — nothing from that build lives here, and nothing here goes there.
+
+## What is in it
+
+- `reports/social-accounts-2026-12-05.md` — cross-platform research on health / food / ingredient social accounts: credentialed educators, label-reading and grocery-aisle accounts, the AI-generated "inside your body" visualisation swarm, AI illustration accounts, myth-busting counter-voices and niche communities. Includes the Taxonomy A–F and ecosystem analysis.
+- `reports/social-accounts-key-findings-2026-12-05.md` — dated key findings from that sweep.
+- `reports/academics-and-app-reviewers-2026-12-05.md` (+ `-part2.md`, `-synthesis-2026-12-05.md`) — academic and food-science voices, food-app reviewers and tool users, non-English scenes, and the official accounts of the scanner apps themselves.
+- `reports/health-apps-market-report-2026-11-20.md` — market report on 20+ food ingredient health apps (Yuka, Open Food Facts, EWG, Fooducate, Think Dirty, ZOE, MyFitnessPal, Bobby Approved and more): histories, growth, business models and funnels, how they aggregate ingredient-risk data and score products, and the barcode / data architecture underneath.
+- `reports/health-apps-key-figures-2026-11-20.md` — key figures from that report.
+- `data/accounts-index.csv` — index extracted from the account tables in the reports (74 rows): name, section, details as reported, source report. The reports are the source of truth; this CSV is a finding aid.
+- `data/apps-index.csv` — index extracted from the apps report tables (30 rows).
+- `taxonomy.md` — Taxonomy A–F for health-food social content, verbatim from the social accounts report §7.1.
+
+## Reading rules
+
+- Every follower count in these reports is a **dated snapshot with a named source**. Counts conflict across aggregators and change daily — never quote one without its date and source, and never average conflicting counts.
+- Credential claims are kept separate from verified credentials throughout. "Dr." in this niche can mean MD, DO, PharmD, DC, ND, PhD, or nothing at all — check the verified column before repeating a claim.
+- Individual health claims made by the accounts catalogued here are **unverified** unless a report says they were checked against a primary source.
+
+## Editing
+
+Any AI agent or person editing this archive follows `AGENTS.md` in this repo.
