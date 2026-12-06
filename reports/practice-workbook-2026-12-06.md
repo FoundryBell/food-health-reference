@@ -33,7 +33,10 @@ from these tests, and its findings cite section numbers below.
   not a detail.
 - **B4 Match on action hides cuts; CONT hides nothing.** TRANS reads CONT
   only inside one uncut shot. A morph or a matched cut is a CUT with the
-  device named in CONTINUITY.
+  device named in CONTINUITY. *Amended 2026-12-06 (deepest audit): a
+  template's claim to continuity is a hypothesis, not an observation —
+  AI-segment joins hide below viewing-grid sampling and are caught only by
+  detection (F6). Boards 19/20 were corrected on exactly this.*
 - **B5 The composite has geography too.** Inset position, split halves and
   caption bands are screen geography; if they never move, say so — that
   stability IS the continuity system (eye-trace, Murch #4).
@@ -92,6 +95,14 @@ from these tests, and its findings cite section numbers below.
   2026-12-06: a host/guest inversion caught exactly this way.)
 - **F5 Provenance is part of the record.** A repost is logged as a repost,
   in the board, where a reader will see it.
+
+- **F6 Transitions are verified, not eyeballed.** Every board's TRANS
+  claims are checked against objective scene-cut detection (ffmpeg,
+  threshold ~0.35). Zero detected cuts corroborates CONT; detected joins
+  inside a "continuous" board force correction. Where panels mark beats
+  rather than shots (long or dense posts), the board is labeled a BEAT
+  BOARD in its form line with the detected discontinuity count — the
+  disclosure is what makes the panel honest (extends F2).
 
 ## Sources
 Mascelli (1965) · Arijon (1976) · Thomas & Johnston (1981) · Katz (1991) ·
