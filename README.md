@@ -16,6 +16,7 @@ This is a **reference archive, not a product**. It is deliberately separate from
 - `data/apps-index.csv` — index extracted from the apps report tables (30 rows).
 - `data/field-guide-index.csv` — index of the Field Guide's named accounts (28 rows: the 11 accounts to open first plus the 17 non-English experts, with region and description as supplied). The full 62 entries live in the Field Guide report itself.
 - `taxonomy.md` — Taxonomy A–F for health-food social content, verbatim from the social accounts report §7.1.
+- `watch-board/` — the Top 20 Food Health Posts watch board: a self-contained page (`watch-board/index.html`) with the 20 selected posts as local video files that play in place.
 
 ## Reading rules
 
