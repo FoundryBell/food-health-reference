@@ -52,7 +52,9 @@ from these tests, and its findings cite section numbers below.
 - **C3 Cutaway ≠ insert.** Insert = detail already inside the master.
   Cutaway = material outside the master. Mislabeling either is an error.
 - **C4 Jump cuts are spends, not accidents.** Log JUMP CUT where time is
-  removed inside a setup; never soften it to CUT.
+  removed inside a setup; never soften it to CUT. Lineage: the device is
+  as old as Méliès' stop-trick and was made modern grammar by Godard's
+  *Breathless* (1960) — cite the lineage, not just the code.
 - **C5 Transition codes are the standard's own.** CUT · CONT · JUMP CUT ·
   DISS · END — the data holds the codes, not prose variants.
 
@@ -103,6 +105,27 @@ from these tests, and its findings cite section numbers below.
   rather than shots (long or dense posts), the board is labeled a BEAT
   BOARD in its form line with the detected discontinuity count — the
   disclosure is what makes the panel honest (extends F2).
+
+## G. Terminology integrity (added by the apparatus audit, 2026-12-06)
+
+- **Sourced terms** carry their literature with them (Mascelli, Murch,
+  Block, Arijon, Thomas & Johnston, X-sheet craft). **Contemporary
+  industry terms** are marked as such: *oner* is current production slang
+  (post-2000s), not a classical term, however standard it now is on sets.
+- **Fleet coinages are labeled coinages**, never dressed as sourced
+  vocabulary: *swarm* (the AI-anatomy channel cluster and its shared
+  template), *caption-beat board* (a beat board whose panels key to
+  caption beats). *Beat board* itself is a genuine story-department form.
+- **Near-collision pairs are policed**: inset (PiP overlay) ≠ insert
+  (detail inside the master); levels (composite layers) ≠ layout.
+- **Tools and their limits** (audited): ffmpeg scene detection at 0.35 is
+  a flagging instrument, not a judge — dissolves double-count, animation
+  movement inflates scores, similar-framing cuts hide; every flagged
+  boundary gets human visual adjudication. The 16×16 luminance panel
+  signature is color-blind and motion-sensitive — flags only, confirmed
+  by eye (its two phantom flags, boards 12/13, came from my own wrong
+  file mapping). Headless screenshots show renders, not console errors;
+  a missing render is the error signal, and renders are always read.
 
 ## Sources
 Mascelli (1965) · Arijon (1976) · Thomas & Johnston (1981) · Katz (1991) ·
