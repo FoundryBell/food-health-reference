@@ -67,3 +67,10 @@ Two finished reports existed only on branches (PRs #2/#3 went `dirty` when PR #1
 | watch-board-practice-audit-2026-12-06.md | 0 | 0 | 0 | 0 |
 | watch-board-utility-review-2026-12-06.md | 0 | 0 | 0 | 0 |
 | wave2-expansion-2026-12-06.md | 0 | 0 | 0 | 0 |
+
+## Repair progress — 2026-12-07 16:36 CT run
+
+- [x] (a) Field-guide indexing pass: `data/field-guide-index.csv` expanded 28 → 63 rows (all named entries), URLs 19 → 39, sourced only from opened/verified fleet pages; 24 rows remain explicitly URL-less with reasons. Detail: `reports/url-repair-fieldguide-2026-12-07.md`. A first-hand verification pass for the 24 remains open.
+- [ ] (b) Bare-domain URLs — unchanged this run.
+- [ ] (c) XXXX placeholders — unchanged this run (register disposition stands).
+- [ ] (d) Apps-index URLs — unchanged this run (4/20, started 16:06 run).
