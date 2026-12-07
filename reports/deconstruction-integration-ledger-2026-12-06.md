@@ -271,9 +271,25 @@ now every 30 minutes (Yogi's order, same message).
       n/d landscape); line count, contrast, stroke presence and the per-item
       safe-zone violation flag ship n/d with reasons stated in typography.json
       and the P13 report (the amendment's fields are answered, not skipped).
-- [ ] P14B structural fit: hook's musical section (intro/drop/chorus), sound provenance
+- [x] P14B structural fit: hook's musical section (intro/drop/chorus), sound provenance
       (original / licensed library / trending original sound), cross-domain spread flag —
       with the Phase 2 BPM pass.
+      — DONE 2026-12-07 10:36 run: script ~/workspace/tools/p14b_sound_structure.py;
+      public dataset sound-structure.json; full report
+      reports/deconstruction-p14b-sound-structure-2026-12-07.md. Sources verified
+      first-hand this run (Chartmetric via TTSVibes, opened: ~340d 2020 -> 48d 2025
+      to 100k TikTok posts, 299 tracks, context only; "waiting for the sound" stays
+      UNRESOLVED per the framework reference audit). Measured: ffprobe tags 9-10 per
+      copy, track-identifying tags 0/19; decoded-audio streamhash 19 unique MD5s
+      (no exact whole-track reuse; same track under different speech NOT excluded);
+      panel sound log names music 0/113 (re-counted). Hook descriptors (librosa
+      full mix, 0-3s): onsets 3 (TardiBabe) to 19 (Bowring); hook RMS vs rest
+      -17.27 dB (InsideBody) to +3.40 dB (IHL); first beat 0.070-1.741 s. All three
+      proposal fields ship n/d x19 with reasons: hook musical section (no
+      music-structure/stem instrument passed R0), music provenance (no panel, tag
+      or sound-page record names a track), cross-domain spread (no sound identity;
+      single-domain corpus). Speech provenance carried from V4-6. boards.json
+      signature.sound_structure_p14b x19 + boards.html line rendered.
 - [ ] P17 completion: loop length (s) + predicted replay multiplier (1x/2x/3x+) — Phase 2.
       PARTIAL 2026-12-07 00:36: loop length (= file duration) now carried for
       all 46 videos in loop-metrics.json; predicted replay multiplier remains
