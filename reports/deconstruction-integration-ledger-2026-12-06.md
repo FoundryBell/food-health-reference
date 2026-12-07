@@ -788,6 +788,27 @@ adjudications A/B/C binding). MC-01..03 are the standing per-post gate from V5 o
       PL-01..04, none inferred); PL-03 30-45s band: 3/6 Shorts inside
       (Zack/Gartner/AnatomyBite). boards.json
       signature.retention_platform_v5 x19 + boards.html line rendered.
-- [ ] V5-4 Cuts, sound, text (JC-01..03, SD-01..04, TX-01..04)
+- [x] V5-4 Cuts, sound, text (JC-01..03, SD-01..04, TX-01..04)
+      — DONE 2026-12-07 14:36 run: script ~/workspace/tools/v5_4_cuts_sound_text.py;
+      public dataset cuts-sound-text-v5.json; full report
+      reports/deconstruction-v5-4-cuts-sound-text-2026-12-07.md. Sources verified
+      first-hand: Dost & Huang PDF in full (JC definitions + bands + N=242
+      results); OpenMontage sound-design card (SD-01/02 — DISCREPANCY FILED: its
+      level table dialogue -6..-12 / music -18..-20 / duck 6-12 differs from the
+      database SD-02 text; both recorded); RouteNote BPM bands; CreatorBlade
+      cross-niche passage; TX-04 safe-zone repo (all-three 288/672/120/300).
+      TX-01 npm page 403 (20 CPS corroborated via search; its eye-tracking URL is
+      an XXXX placeholder, UNVERIFIED); TX-02 Wiley 403 + TX-03 ACM not opened —
+      UNVERIFIED, database text only. JC: jump-cut joins on 1/19 boards only
+      (Parrish 9 = 5 panel + 4 adjudicated, 1.52/10s); seamless coded 0;
+      overlapping n/d on every join (ASR cannot represent overlap — JC-02 cap
+      unevaluable). SD-01: dBTP NEW measurement on all 19 copies, -8.09 (Perez)
+      to +1.86 (Yuka), 11/19 over -1.0 dBTP (copies are re-encodes, stated).
+      SD-02 full-mix proxy -2.11..+1.06 dB, stem ducking n/d. SD-03 bands as PG
+      rule applications; cut-to-beat stays QUARANTINED. SD-04 n/d x19 (no sound
+      identity). TX-01 minimum-CPS: exactly 1 text shot over 20 CPS (Yuka shot 2,
+      142 chars, CPS-min 23.7). TX-02/TX-03/TX-04 per-item fields n/d with
+      reasons. boards.json signature.cuts_sound_text_v5 x19 + boards.html line
+      rendered.
 - [ ] V5-5 Narrative & motion (NS-01..05, MF-01..03)
 - [ ] V5-6 Remix, search, friction, provenance, accessibility (RM, SE, FR, PV, AC) + MC-01..03 gate on every recipe
