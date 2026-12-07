@@ -246,8 +246,23 @@ now every 30 minutes (Yogi's order, same message).
       gap closes x20, jump-cut fluency x1 (Parrish — reset, not gain), channel
       conflict x1 (Perez). Every line labelled hypothesis + corpus scope; rendered
       on boards.html, live-verified (live boards.json serves all 117).
-- [ ] P11C vertical-axis position code: per board, where eyes/hands/text sit in the 9:16
+- [x] P11C vertical-axis position code: per board, where eyes/hands/text sit in the 9:16
       frame against safe-zone bands (top 180-220px UI zone, 80-100px side margins) — Phase 3.
+      — DONE 2026-12-07 10:06 run: script ~/workspace/tools/p11c_vertical_axis.py;
+      public dataset vertical-axis.json; full report
+      reports/deconstruction-p11c-vertical-axis-2026-12-07.md. Bands: top
+      180–220px = 9.4–11.5% of frame height; union with 80–100px sides =
+      22.8–27.9% (26.2% at 220/90 midpoints) on all 17 vertical copies; landscape
+      ×2 n/d. Adjacency-rule coding (zone word ≤60 chars from element word, same
+      sentence; v1 pattern-order pass produced 3 adjudicated false positives,
+      corrected, filed in the report): subject vertical coded 37/113 (middle 20,
+      full-height 8, upper 5, lower 4), horizontal 23/113 (center 22, both 1);
+      eyes/face 6/113, hands 5/113, text 2/82 — both MassSpec header shots, both
+      upper, both intersecting the top UI band as coded. Per-item pixel position
+      + subject-height ratio n/d (no segmentation instrument passed R0).
+      boards.json signature.vertical_axis_p11c ×19 + boards.html line rendered,
+      DOM-verified locally pre-push. (Ledger check-off applied by main session
+      2026-12-07 after the run's git access was blocked by an execution-risk check.)
 - [x] P13 full text coding: word count, reveal mode, line count, contrast, stroke presence,
       safe-zone violation flag + % frame under UI chrome — Phase 3 (flagship first).
       — DONE 2026-12-07 06:36 run with the Phase 3 P13 block above: word count,
