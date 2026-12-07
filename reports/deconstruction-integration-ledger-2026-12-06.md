@@ -54,8 +54,22 @@ every live change screenshot-verified by Muse personally before it is reported.
       (0 cuts detected — matches their null first-interrupt). signature.bpm is now an
       object (value/bucket/alignment/counts/instrument) and renders in the Sound line
       on boards.html, screenshot-verified live this run.
-- [ ] P8 colour: panel-level ΔE2000 drift log for the AI boards (object/character drift,
+- [x] P8 colour: panel-level ΔE2000 drift log for the AI boards (object/character drift,
       Proposal from the Standard's own gap list) — per-board drift summary into signature
+      — DONE 2026-12-07 00:06 run: script ~/workspace/tools/color_drift_pass.py
+      (whisper-venv numpy+PIL); full report
+      reports/deconstruction-p8-colour-drift-2026-12-07.md. Scope = the 9 boards whose
+      provenance is not purely human-captured (7 AI-generated + Zack AI-assisted CGI +
+      Gartner hybrid); all 19 measured, human boards are the comparison set. Per panel:
+      mean sRGB → CIELAB (D65); CIEDE2000 between consecutive panel means.
+      signature.color_drift now on all 9 AI boards (mean/max/first→last/cumulative +
+      full step log + instrument + limit) and renders on boards.html (screenshot-verified
+      live this run). AI-board mean consecutive ΔE2000: AnatomyBite lowest 12.12
+      (moderate), IYB Daily highest 26.37; mean of AI means 18.98, pure-AI subset 20.04,
+      human comparison 11.26 — BUT overlap is wide (human Carvalho 32.18 exceeds every
+      AI board; human ALBY 0.73 is the floor), so the log is scene-inclusive global
+      colour and does NOT prove object/character drift: object_character_drift ships as
+      n/d in every signature (no object/face tracking instrument in the local files).
 - [ ] P17 loop: extend loop metrics to all 46 videos (not only the 19 boarded)
 
 ## Phase 3 — annotation-protocol passes (scheduled runs)

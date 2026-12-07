@@ -30,3 +30,4 @@ Any AI agent or person editing this archive follows `AGENTS.md` in this repo.
 
 - `reports/deconstruction-framework-v3-2026-12-06.md` + `reports/deconstruction-integration-ledger-2026-12-06.md` — the 30-proposal deconstruction framework integration: computed signatures per board, phased 12-hour programme.
 - `reports/deconstruction-p14a-bpm-2026-12-06.md` — P14A BPM pass: librosa tempo, BPM buckets and beat-cut alignment for all 19 boards, with instrument, verification cross-checks and limits.
+- `reports/deconstruction-p8-colour-drift-2026-12-07.md` — P8 colour drift: panel-level CIEDE2000 drift log for the 9 AI-involved boards (per-panel Lab + consecutive steps), human-captured comparison set, and the scene-inclusive limit (object/character drift = n/d).
