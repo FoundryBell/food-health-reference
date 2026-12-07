@@ -192,10 +192,32 @@ every live change screenshot-verified by Muse personally before it is reported.
       RECIPE HONESTY block stays open on Murch-ordinal rendering + full tiering
       display. boards.html recipe lines + Standard paragraph rendered,
       screenshot-verified.
-- [ ] P16/P18/P21/P24/P25/P27: completion-design targets per recipe; lifecycle fields
+- [x] P16/P18/P21/P24/P25/P27: completion-design targets per recipe; lifecycle fields
       (trend age/saturation as n/d-with-reason where no instrument exists); cross-platform
       parameter split where the same format exists on 2+ platforms; SEO keyword inventories
       from transcripts + on-screen text; cultural tags per board
+      — DONE 2026-12-07 09:06 run: script ~/workspace/tools/p16_p18_p21_p24_p25_p27.py;
+      public dataset seo-cultural-lifecycle.json; full report
+      reports/deconstruction-p16-p18-p21-p24-p25-p27-2026-12-07.md. P24 counted:
+      spoken + on-screen (136 verbatim P13 segments) + title inventories x19;
+      semantic density 0.387 (Carvalho) to 0.949 (FoodieFun), n/d on the 4
+      no-speech boards; exactly ONE hashtag in the entire board record (Parrish
+      #shorts — an unrestricted first pass caught palette hex codes and was
+      corrected to text fields only); hashtag tier mix / search volume /
+      description SEO n/d with reasons; search-intent class by stated title rule.
+      P27: language + format-localisation coded x19 (Perez = Spanish instance of
+      an English-boarded family; swarm = transnational template); Hofstede/Hall
+      n/d x19 (ecological-fallacy reason stated). P18/P25: trend age / saturation /
+      half-life / Creative Center state n/d x19 with missing instruments named;
+      counted lifecycle fact = swarm replication 6 posts / 4 platforms. P21:
+      split exists for exactly 1 family (AI Anatomy: TikTok 2, YouTube Short 2,
+      Facebook 1, Instagram 1; durations/LUFS-I/P20/loop per platform,
+      associational only). P16: completion_target_p16 per recipe in
+      recipes-17.json (labelled hypotheses); the P16 survival method test cannot
+      run as specified (n=1 per recipe; swarm outcomes n/d on 3/6, 3 metric
+      definitions) — stated per recipe, not faked. recipes-17 §§9/10/14/16
+      refreshed; boards.html SEO/culture/lifecycle line rendered x19,
+      DOM-verified locally pre-push.
 - [ ] Final audit: every signature field on every board traced to an instrument or a stated
       rule; integration map updated to final state; closing report to Yogi; remove the
       12-hour job
@@ -239,8 +261,13 @@ now every 30 minutes (Yogi's order, same message).
       grid/search safe-zone compliance — Phase 3.
 - [ ] P16 method: recipe non-negotiables must be the parameters that SURVIVE across posts
       with different completion outcomes, not merely correlate with high views — Phase 4.
-- [ ] P24/P26 specifics: hashtag tier mix (big/mid/niche), semantic density, search-intent
+- [x] P24/P26 specifics: hashtag tier mix (big/mid/niche), semantic density, search-intent
       class; comment-derived format signal (sequel / tutorial / rebuttal asks) — Phase 4.
+      — DONE 2026-12-07 09:06 run with the Phase 4 block above: semantic density
+      counted x15 (n/d no-speech x4), search-intent class coded by title rule x19,
+      hashtag tier mix n/d (record carries exactly 1 hashtag; tiers are
+      platform-wide volumes); comment-derived format signal closed n/d by the
+      08:06 P22/P26 pass (no verbatim comments readable without login).
 - [ ] P30: the 17 schema sections are enumerated in the standard v3 addendum; recipes are
       not "extended" until all 17 exist per recipe (n/d allowed, absence is not) — Phase 4.
 
