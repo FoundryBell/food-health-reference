@@ -55,3 +55,16 @@ Every board in boards.json now carries a `signature` object:
 ## Phases 2–4
 Tracked in deconstruction-integration-ledger-2026-12-06.md; a scheduled run every ~2 hours
 advances them for 12 hours from 2026-12-06 22:30 CT and reports to the originating chat.
+
+## Addendum — careful re-read (2026-12-06 22:40)
+Three corrections of emphasis the re-read forced:
+1. The framework's core demand is CAUSAL, not descriptive: each measured parameter must
+   carry its predicted effect and the conditions (platform, audience, decay) under which
+   it holds. Phase 1's signatures are the instrument layer; the predicted-effect layer is
+   now an explicit ledger block (Phase 3).
+2. P30 s.1 temporal signature requires distributional shape (CV, lognormal sigma,
+   first-sixth ratio), not just ASL/MSL — now computed (see ledger).
+3. P30's 17 sections, enumerated: 1 Temporal, 2 Scale, 3 Transition, 4 Sonic, 5 Text,
+   6 Motion, 7 Hook, 8 Cognitive, 9 Platform, 10 Discoverability, 11 Provenance,
+   12 Accessibility, 13 Audience, 14 Cultural, 15 Remix, 16 Lifecycle, 17 Outcome.
+   A recipe is complete only when all 17 sections exist (values may be n/d with reasons).

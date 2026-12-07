@@ -57,6 +57,39 @@ every live change screenshot-verified by Muse personally before it is reported.
       rule; integration map updated to final state; closing report to Yogi; remove the
       12-hour job
 
+
+## Careful re-read amendments (Yogi, 2026-12-06 22:37 — "Read what I wrote very carefully")
+Re-reading the framework against Phase 1 caught the following. The programme cadence is
+now every 30 minutes (Yogi's order, same message).
+- [x] P4/P6 temporal shape (via P30 s.1): CV, lognormal sigma, first-sixth cut share on
+      detected cuts — computed + rendered 2026-12-06 22:40. (Smart Food: 80% of cuts in the
+      first sixth; Bowring sigma 2.6, Yuka 2.39 — extreme skew; Parrish/Gartner/Bowring/Yuka
+      first-sixth share 0% — long first shots.)
+- [ ] CAUSAL LAYER (the framework's stated core absence): every signature must gain a
+      "predicted effect" reading — why the measured choice works, per the cited studies
+      (e.g. P12: low-correspondence dissolve predicted preferred over low-correspondence cut;
+      seamless jump cuts raise fluency). Measurements without predicted effects do not
+      satisfy the framework. Add per-board predicted-effect lines in Phase 3, sourced.
+- [ ] P11C vertical-axis position code: per board, where eyes/hands/text sit in the 9:16
+      frame against safe-zone bands (top 180-220px UI zone, 80-100px side margins) — Phase 3.
+- [ ] P13 full text coding: word count, reveal mode, line count, contrast, stroke presence,
+      safe-zone violation flag + % frame under UI chrome — Phase 3 (flagship first).
+- [ ] P14B structural fit: hook's musical section (intro/drop/chorus), sound provenance
+      (original / licensed library / trending original sound), cross-domain spread flag —
+      with the Phase 2 BPM pass.
+- [ ] P17 completion: loop length (s) + predicted replay multiplier (1x/2x/3x+) — Phase 2.
+- [ ] P23 upgrade: redundancy index proper = % shots where speech AND text AND visual
+      action carry the SAME proposition (three-channel), plus working-memory load = count
+      of concurrent channels carrying novel information — Phase 3 annotation.
+- [ ] P29 cover coding: cover type, face presence, text concreteness, cover-text sentiment,
+      grid/search safe-zone compliance — Phase 3.
+- [ ] P16 method: recipe non-negotiables must be the parameters that SURVIVE across posts
+      with different completion outcomes, not merely correlate with high views — Phase 4.
+- [ ] P24/P26 specifics: hashtag tier mix (big/mid/niche), semantic density, search-intent
+      class; comment-derived format signal (sequel / tutorial / rebuttal asks) — Phase 4.
+- [ ] P30: the 17 schema sections are enumerated in the standard v3 addendum; recipes are
+      not "extended" until all 17 exist per recipe (n/d allowed, absence is not) — Phase 4.
+
 ## Honest limits (recorded at opening)
 - Retention curves (P10), Creative Center trend state (P25) and comment sentiment (P26)
   require platform-side data not in the local files; they ship as fields with n/d + reason
