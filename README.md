@@ -1,5 +1,7 @@
 # Food Health Reference Archive
 
+> **New here? Read [START-HERE.md](START-HERE.md) first** — one page: what this archive is, what to read in what order, and where the live board is. Reports are mapped in [reports/INDEX.md](reports/INDEX.md).
+
 Private reference archive for Foundry Bell research on food, ingredients and health content online. Created 2026-12-05.
 
 This is a **reference archive, not a product**. It is deliberately separate from the `ingredient-lookup` app and from the 530,805-row product database — nothing from that build lives here, and nothing here goes there.
