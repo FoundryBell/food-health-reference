@@ -185,6 +185,16 @@ CPU-only box — feasibility is R0's job, with named fallbacks.
       median + breakout multiple, metric-definition per platform, associational only;
       recipe elements tiered observed/replicated/tested)
 - [ ] V4-15 megapicture outputs (shot strip + tier lanes + t=0 hook stack) + final audit
+- QUADRUPLE-CHECK (2026-12-07 00:48): all fifteen re-read line by line — none missing.
+      Corrections filed in the plan's quadruple-check addendum: (a) P17 loop-all-46 in
+      fact COMPLETED 00:36 (d055862) under the pre-v4 job — it stands, but V4-1/V4-2 gain
+      an SSIM reconciliation sub-task (re-implementation vs stored Phase 1 values differ,
+      mean |ΔSSIM| 0.111; loop lengths re-derived from PTS); Addendum 2's "P17 QUEUED"
+      line is stale. (b) VFR flag via vfrdet + PTS durations, not rate-equality.
+      (c) OCR sampling driven by V4-2 scene scores (caption pops are boundaries).
+      (d) Gap close gains closed-but-disappointing (Loewenstein). (e) One word-alignment
+      pass feeds SPEECH tier, hook verbal channel, gap timing and ducking — V4-6/7 must
+      run before V4-8/9. (f) CTA contrast always cited with its median-3 baseline.
 
 
 ## Triple-check blocks (added 2026-12-07 00:45, from Addendum 2 of the v3 standard)
@@ -199,6 +209,22 @@ CPU-only box — feasibility is R0's job, with named fallbacks.
       as ordinal; metric-definition field per boarded post (V4-14).
 - [ ] P22 RELIABILITY LABEL: hook_trigger rendered as interpretive until the V4-8
       codebook pass lands; align classes with the Estonian-study types where they map.
+
+
+## Reference-audit amendments (2026-12-07 01:05, from reports/reference-audit-2026-12-07.md)
+- [ ] CAMERA recode under Salt's rule: movement counts only >10deg pan/tilt or true
+      translation; reframing excluded; scale fields gain "relative to copy framing"
+      qualifier (Phase 3 / V4-5 pass).
+- [ ] GAP LEDGER payoff field: every gap coded pays-off / deflates / reopens
+      (Loewenstein disappointment clause), alongside explicit/implied + open/close times.
+- [ ] CAUSAL-LAYER SCOPE RULE: predicted effects are labelled hypotheses with corpus
+      scope; n=19 supports mechanism description only (Estonian-study humility clause,
+      from the first-hand read).
+- [ ] METRIC REGIME field: each outcome number carries its metric definition + whether
+      it predates/postdates the 2025-03-31 YouTube change; breakout multiples computed
+      only within one regime.
+- [ ] R0 CITATION FIX: V4-13's second link (arXiv 2602.04939) is SynthForensics, not
+      VBench — re-verify the saturation claim against 2411.13503 before citing.
 
 ## Honest limits (recorded at opening)
 - Retention curves (P10), Creative Center trend state (P25) and comment sentiment (P26)
