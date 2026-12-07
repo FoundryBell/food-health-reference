@@ -230,11 +230,22 @@ now every 30 minutes (Yogi's order, same message).
       detected cuts — computed + rendered 2026-12-06 22:40. (Smart Food: 80% of cuts in the
       first sixth; Bowring sigma 2.6, Yuka 2.39 — extreme skew; Parrish/Gartner/Bowring/Yuka
       first-sixth share 0% — long first shots.)
-- [ ] CAUSAL LAYER (the framework's stated core absence): every signature must gain a
+- [x] CAUSAL LAYER (the framework's stated core absence): every signature must gain a
       "predicted effect" reading — why the measured choice works, per the cited studies
       (e.g. P12: low-correspondence dissolve predicted preferred over low-correspondence cut;
       seamless jump cuts raise fluency). Measurements without predicted effects do not
       satisfy the framework. Add per-board predicted-effect lines in Phase 3, sourced.
+      — DONE 2026-12-07 09:36 run with the CAUSAL-LAYER SCOPE RULE below: script
+      ~/workspace/tools/causal_layer.py; public dataset predicted-effects.json; full
+      report reports/deconstruction-causal-layer-2026-12-07.md. 117 hypothesis lines
+      on 19 boards (6-7 per board), rule-derived from measured fields only:
+      transition correspondence x19 (low-correspondence case exists on exactly 1
+      board — IYB Daily, 3 dissolves), loop replay x19 (mechanism present 1/19,
+      ALBY), density/working-memory x19 (overload-prone x3), loudness normalisation
+      x19, hook window x19 (churn source labelled NOT first-hand verified, ACM 403),
+      gap closes x20, jump-cut fluency x1 (Parrish — reset, not gain), channel
+      conflict x1 (Perez). Every line labelled hypothesis + corpus scope; rendered
+      on boards.html, live-verified (live boards.json serves all 117).
 - [ ] P11C vertical-axis position code: per board, where eyes/hands/text sit in the 9:16
       frame against safe-zone bands (top 180-220px UI zone, 80-100px side margins) — Phase 3.
 - [x] P13 full text coding: word count, reveal mode, line count, contrast, stroke presence,
@@ -579,9 +590,12 @@ CPU-only box — feasibility is R0's job, with named fallbacks.
       — DONE 2026-12-07 04:06 run with V4-9: payoff set pays-off / deflates /
       reopens / closed-but-disappointing / open-at-end coded on all 21 gaps
       (counts in the V4-8/V4-9 check-off above).
-- [ ] CAUSAL-LAYER SCOPE RULE: predicted effects are labelled hypotheses with corpus
+- [x] CAUSAL-LAYER SCOPE RULE: predicted effects are labelled hypotheses with corpus
       scope; n=19 supports mechanism description only (Estonian-study humility clause,
       from the first-hand read).
+      — DONE 2026-12-07 09:36 run with the CAUSAL LAYER above: scope string carried
+      on every one of the 117 lines and in signature.predicted_effects_scope x19;
+      the render states the rule in full.
 - [x] METRIC REGIME field: each outcome number carries its metric definition + whether
       it predates/postdates the 2025-03-31 YouTube change; breakout multiples computed
       only within one regime.
