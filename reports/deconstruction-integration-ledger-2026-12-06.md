@@ -214,8 +214,26 @@ CPU-only box — feasibility is R0's job, with named fallbacks.
       loop_reconciliation; flips: Perez seamless→no loop (0.897/5.46),
       ALBY no loop→seamless (0.906/4.41). Loop lengths re-derived from PTS
       in loop-metrics.json. Live-verified by screenshot this run.
-- [ ] V4-2 cut scores: ffmpeg score series (3 thresholds) + PySceneDetect
+- [x] V4-2 cut scores: ffmpeg score series (3 thresholds) + PySceneDetect
       Content/Adaptive/Threshold + human verdict per boundary; "zero cuts at 0.35" retired
+      — DONE 2026-12-07 02:06 run: scripts ~/workspace/tools/v4_2_collect.py +
+      v4_2_adjudicate.py; public dataset cut-scores.json; full report
+      reports/deconstruction-v4-2-cut-scores-2026-12-07.md; archive data
+      reports/v4-2-data/ (full per-frame scene-score series + PySceneDetect
+      frame-stats CSVs for all 19 boards). 337 candidates adjudicated by stated
+      rules anchored to the human panel record: cut 314, jump cut 4 (all
+      Parrish), caption pop / overlay change 14, end-of-file 5, dissolve 0,
+      morph 0, flash 0. Findings: only Zack has no boundary found by any
+      detector (max score 0.031/930f); InsideBody is cut-joined (4 cuts, max
+      ffmpeg score 0.347 — 0.003 under the old threshold); Perez's 6 candidates
+      are overlay beats on the locked take (form-record override, evidenced);
+      panel DISS labels NOT corroborated (IYB's 7 joins are single-frame
+      spikes — V4-3/V4-5 recode inherits this); Threshold detector fires on
+      1/19 boards (TardiBabe, 1 fade). Stored 0.35 counts reproduce exactly on
+      17/19 (Gartner 6 vs 8 on the 13v board copy; Foodie Fun 3 vs 4).
+      boards.json signature.cut_scores on all 19 + meta.verification rewritten;
+      boards.html renders the Cut scores line + retired language; live
+      screenshot verification in the run report.
 - [ ] V4-3/V4-5 Cinemetrics tables (shots/beats/events separate; n/ASL/median/SD/sequence;
       scale shares per shot AND per second) + field redefinitions (SIZE ratio + cut-lines,
       CAMERA split, ANGLE 3 axes, TRANS = 4 relations + join mechanism, Murch ordinal)
