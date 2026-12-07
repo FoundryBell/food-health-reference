@@ -324,6 +324,7 @@ CPU-only box — feasibility is R0's job, with named fallbacks.
       hand drift log; comparability fields (dates, followers-at-posting, account
       median + breakout multiple, metric-definition per platform, associational only;
       recipe elements tiered observed/replicated/tested)
+- [ ] SHOT-ANALYSIS v3 hand-coding, remaining boards (added 2026-12-07 04:45 CT on Yogi's order): function / Murch / Block / gap coding for the 72 shots of the 12 non-flagship boards, same codebook as reports/shot-analysis-v3-2026-12-07.md, plus speaker-visibility coverage notation (straight/wavy) per speech shot. Measured layer (palette, speech coverage, boundary score, text items) is already live on all 113 panels.
 - [ ] V4-15 megapicture outputs (shot strip + tier lanes + t=0 hook stack) + final audit
 - QUADRUPLE-CHECK (2026-12-07 00:48): all fifteen re-read line by line — none missing.
       Corrections filed in the plan's quadruple-check addendum: (a) P17 loop-all-46 in
