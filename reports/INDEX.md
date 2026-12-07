@@ -29,6 +29,7 @@ Every report in this folder, grouped by topic, with a one-line summary taken fro
 - [deconstruction-integration-ledger-2026-12-06.md](deconstruction-integration-ledger-2026-12-06.md) — Deconstruction integration ledger — 30-proposal framework (opened 2026-12-06, 22:30 CT)
 - [deconstruction-p13-typography-2026-12-07.md](deconstruction-p13-typography-2026-12-07.md) — P13 typography — per-shot text coding, all 19 boards (2026-12-07)
 - [deconstruction-p14a-bpm-2026-12-06.md](deconstruction-p14a-bpm-2026-12-06.md) — P14A BPM pass — librosa tempo + beat-cut alignment (2026-12-06)
+- [deconstruction-p14b-sound-structure-2026-12-07.md](deconstruction-p14b-sound-structure-2026-12-07.md) — P14B structural fit — audio tags, stream fingerprints and measured hook descriptors for the 19 storyboarded posts (2026-12-07)
 - [deconstruction-p16-p18-p21-p24-p25-p27-2026-12-07.md](deconstruction-p16-p18-p21-p24-p25-p27-2026-12-07.md) — Phase 4 (P16/P18/P21/P24/P25/P27) — counted SEO inventories, cultural coding, lifecycle fields and the cross-platform split for all 19 boards, plus per-recipe completion targets
 - [deconstruction-p17-loop-all46-2026-12-07.md](deconstruction-p17-loop-all46-2026-12-07.md) — P17 loop extension — loop metrics for all 46 videos (2026-12-07)
 - [deconstruction-p19-p20-accessibility-synthetic-2026-12-07.md](deconstruction-p19-p20-accessibility-synthetic-2026-12-07.md) — P19/P20 deepen + P20 recode — accessibility tiers (proposal 0–3) and synthetic-element inventory
@@ -82,4 +83,4 @@ Every report in this folder, grouped by topic, with a one-line summary taken fro
 - [v4-2-data/](v4-2-data/) — Folder of supporting data files.
 - [watch-board-utility-review-2026-12-06.md](watch-board-utility-review-2026-12-06.md) — Watch board utility review — 2026-12-06 (evening)
 
-62 entries indexed (every report, audit file and the v4-2-data folder in reports/).
+63 entries indexed (every report, audit file and the v4-2-data folder in reports/).
