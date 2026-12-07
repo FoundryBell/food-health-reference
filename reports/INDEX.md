@@ -36,6 +36,7 @@ Every report in this folder, grouped by topic, with a one-line summary taken fro
 - [deconstruction-p22-p26-hooks-audience-2026-12-07.md](deconstruction-p22-p26-hooks-audience-2026-12-07.md) — P22/P26 hooks + audience — hook survival read ×19 (retention n/d, no instrument) + comment-readability test: 0 verbatim texts on YouTube Shorts/TikTok/Instagram/Facebook
 - [deconstruction-p30-recipes-17-2026-12-07.md](deconstruction-p30-recipes-17-2026-12-07.md) — P30 unified schema — all 9 format recipes extended to the full 17 sections (153 total); absence not allowed, n/d-with-reason instead
 - [deconstruction-p8-colour-drift-2026-12-07.md](deconstruction-p8-colour-drift-2026-12-07.md) — P8 colour drift — panel-level ΔE2000 drift log (2026-12-07)
+- [deconstruction-p11c-vertical-axis-2026-12-07.md](deconstruction-p11c-vertical-axis-2026-12-07.md) — P11C vertical axis — where subjects, eyes, hands and text sit in the 9:16 frame against the safe-zone bands, coded for all 113 shots (2026-12-07)
 - [deconstruction-r0-gate-2026-12-07.md](deconstruction-r0-gate-2026-12-07.md) — R0 research gate — closing report (2026-12-07, 01:06–01:40 CT run)
 - [deconstruction-shot-analysis-remaining-2026-12-07.md](deconstruction-shot-analysis-remaining-2026-12-07.md) — Shot analysis v3 — remaining boards hand-coding (2026-12-07)
 - [deconstruction-standard-2026-12-06.md](deconstruction-standard-2026-12-06.md) — Deconstruction standard — how the top posts were made, documented to remake them (2026-12-06)
@@ -81,4 +82,4 @@ Every report in this folder, grouped by topic, with a one-line summary taken fro
 - [v4-2-data/](v4-2-data/) — Folder of supporting data files.
 - [watch-board-utility-review-2026-12-06.md](watch-board-utility-review-2026-12-06.md) — Watch board utility review — 2026-12-06 (evening)
 
-61 entries indexed.
+62 entries indexed (every report, audit file and the v4-2-data folder in reports/).
