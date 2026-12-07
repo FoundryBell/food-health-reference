@@ -246,6 +246,19 @@ every live change screenshot-verified by Muse personally before it is reported.
       description, identity UNCONFIRMED, recorded in the row. Block stays
       OPEN on (a)-verification for 24 rows, (b) bare domains, (d)
       apps-index 4/20, and GitHub-side PR listing.
+      — 2026-12-07 17:06 run: URL queue item (d) apps-index DONE
+      (report: reports/url-repair-apps-index-2026-12-07.md):
+      data/apps-index.csv named apps with verified URLs 4/20 -> 18/20,
+      every new URL opened first-hand this run (14 added: Fooducate,
+      Think Dirty, ZOE, MyFitnessPal, Bobby Approved + QuelProduit via
+      their official Google Play listings, Fig, Spoonful, Sift,
+      CodeCheck, Buycott, CSPI Chemical Cuisine, INCI Beauty, Olive).
+      Two rows stay URL-less with reasons: GoodGuide defunct (shut down
+      2020-06-01, verified this run) and Giki Badges (badges.giki.earth
+      cited in two opened pages but DNS-unresolvable in both the text
+      fetch and the live browser this run — not counted as opened).
+      Block stays OPEN on (a)-verification for 24 rows, (b) bare
+      domains, and GitHub-side PR listing.
 
 
 ## Careful re-read amendments (Yogi, 2026-12-06 22:37 — "Read what I wrote very carefully")
