@@ -28,8 +28,18 @@ every live change screenshot-verified by Muse personally before it is reported.
 - [x] File: deconstruction standard v3 addendum (this framework, citations as supplied)
 
 ## Phase 2 — standard library passes (scheduled runs)
-- [ ] P1B/1C loudness done in Phase 1 via ffmpeg loudnorm (LUFS-I + LRA per board) — verify
+- [x] P1B/1C loudness done in Phase 1 via ffmpeg loudnorm (LUFS-I + LRA per board) — verify
       values render; add platform-normalisation note (YouTube ≈ −14 LUFS, TikTok ≈ −15)
+      — DONE 2026-12-06 23:06 run: re-measured with ffmpeg loudnorm on the board copies;
+      sampled boards match stored values exactly (Perez −25.95 LUFS-I / LRA 3.1 LU on 07.mp4;
+      Parrish −19.25 / 16.6 on 16.mp4; Zack −12.07 / 2.0 and Gartner −20.06 / 1.3 on the
+      vertical board copies 12v/13v — the plain 12.mp4 reads −12.31 / 2.7, so the stored
+      values provably came from the board copies). Values render in each board's Full
+      signature Sound line (live-verified by screenshot this run). Added
+      signature.platform_normalisation to all 19 boards (Δ = target − LUFS-I): YouTube Δ
+      range −1.93 dB (Zack, loudest) to +11.95 dB (Perez, quietest); only 3/19 boards are
+      louder than −14 (Zack −1.93, Yuka −0.65, AnatomyBite −0.15); TikTok Δ = YouTube Δ − 1
+      throughout. Note + per-board Δ now render on boards.html.
 - [ ] P14A BPM: install librosa into a dedicated venv; BPM + BPM bucket + beat-cut alignment
       (% detected cuts within ±2 frames of a beat) per board; fill signature.bpm
 - [ ] P8 colour: panel-level ΔE2000 drift log for the AI boards (object/character drift,
