@@ -13,9 +13,12 @@ Plus: README.md, AGENTS.md, taxonomy.md, data/ (accounts-index.csv, apps-index.c
 ## Branch-only — NOT on main until merged (the standing risk this index exists to close)
 | Branch | Adds | PR |
 |---|---|---|
-| ai-viral-accounts-2026-12-06 | reports/ai-viral-accounts-2026-12-06.md (8 AI personas, cards 21–28) | PR #1 — open, mergeable state was still computing at audit |
-| film-language-patterns-2026-12-06 | reports/film-language-patterns-2026-12-06.md (113-panel patterns + research agenda) | PR #2 — opened 2026-12-07 by Muse, clean |
-| viral-operational-db-2026-12-07 | reports/viral-informational-content-operational-database-2026-12-07.md (52 rules, verbatim, 150-URL index) + reports/viral-operational-integration-2026-12-07.md (Phase V5-1…V5-6) + data/viral-operational-rules-index.csv | PR #3 — opened 2026-12-07 by Muse, clean |
+| ai-viral-accounts-2026-12-06 | reports/ai-viral-accounts-2026-12-06.md (8 AI personas, cards 21–28) | PR #1 — **MERGED to main** (merge commit d749eeb) |
+| film-language-patterns-2026-12-06 | reports/film-language-patterns-2026-12-06.md (113-panel patterns + research agenda) | PR #2 — content **re-filed on main 2026-12-07** (file verified byte-identical to the branch version); PR itself superseded |
+| viral-operational-db-2026-12-07 | reports/viral-informational-content-operational-database-2026-12-07.md (52 rules, verbatim, 150-URL index) + reports/viral-operational-integration-2026-12-07.md (Phase V5-1…V5-6) + data/viral-operational-rules-index.csv | PR #3 — content **re-filed on main 2026-12-07** (all three files verified byte-identical to the branch versions); PR itself superseded |
+| master-integration-index-2026-12-07 | this index (repo root) | PR #4 — **MERGED to main 2026-12-07** (merge commit ce75785) |
+
+Update 2026-12-07 (01:36 run): the GitHub App token in this run's shell cannot read PRs via the API ("Resource not accessible by personal access token" on the pulls endpoints, verified this run), so PR #2/#3 integration was landed by git content verification instead: branch files compared byte-for-byte, then committed to main. PR #4 was merged through GitHub in the same window. Also landed on main this run: reports/url-and-coverage-audit-2026-12-07.md + data/url-audit-per-report.csv + data/url-master-index.csv, and reports/deconstruction-v4-1-exact-time-2026-12-07.md (V4-1). R0 closed the ELAN, tool-feasibility and SynthForensics gaps listed below (see reports/deconstruction-r0-gate-2026-12-07.md).
 
 Rule from this audit forward: no branch counts as "integrated" until its PR is merged to main and the file is verified present on main.
 
@@ -31,9 +34,9 @@ Rule from this audit forward: no branch counts as "integrated" until its PR is m
 
 ## Known gaps — never guess over these
 - 11 URLs in the viral database contain literal XXXX placeholders (index #66, 71, 88, 92, 107, 110, 123, 133 + TX-01, FR-02 evidence lines): UNVERIFIED. Replace only by finding and opening the real source.
-- ELAN manual: fetch failed twice; ELAN specifics are cited at one remove, labelled, until read first-hand via the live browser (R0).
-- Drift-saturation second citation is SynthForensics — re-verify before V4-13 cites it.
-- Tool feasibility unproven on this CPU-only box: PySceneDetect, WhisperX, inaVAMOS/inaSpeechSegmenter (research licence), videocr/PaddleOCR — R0 tests each on one small file, fallbacks recorded in the ledger.
+- ELAN manual: **CLOSED by R0 2026-12-07** — ch. 2 read first-hand (tier kinds + five stereotypes verified); compare-annotator specifics not in ch. 2, so V4-8 cites ELAN compare at one remove, labelled.
+- Drift-saturation second citation is SynthForensics — **CLOSED by R0**: claim retired (rests on zero verified sources); V4-13 proceeds on the similarity-dip instrument alone.
+- Tool feasibility: **CLOSED by R0** — PySceneDetect PASS; inaSpeechSegmenter/inaVAMOS FAIL (disk + research-only licence), WhisperX FAIL, videocr-PaddleOCR FAIL; plan-named fallbacks engaged and recorded in the R0 report.
 - Adjudications carried, not silently resolved: CL-04 redundancy = decorative text only (captions are AC/WCAG, separate channel); SD-01 −14 LUFS vs ≈−16 platform figures (measure each file); PG rules are maker practice/heuristic, never measured effects; C2PA spec version differs between the viral DB (2.1) and V4 notes (1.3).
 
 ## How future work builds on this

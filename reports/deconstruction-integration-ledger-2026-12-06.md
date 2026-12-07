@@ -196,7 +196,24 @@ CPU-only box — feasibility is R0's job, with named fallbacks.
       log crop + thresholds per run); C2PA manifest-state fields (embedded / external /
       redacted / ingredient count, per spec 1.3); OTIO mapping to native objects
       (Transitions/Markers/Gaps/Stacks) with RationalTime rates inherited from V4-1.
-- [ ] V4-1 exact time: per-file rates, VFR flag, PTS timeline; TC/DUR re-derived
+- [x] V4-1 exact time: per-file rates, VFR flag, PTS timeline; TC/DUR re-derived
+      — DONE 2026-12-07 01:36 run: script ~/workspace/tools/v4_1_exact_time.py;
+      dataset exact-time.json in the public repo; full report
+      reports/deconstruction-v4-1-exact-time-2026-12-07.md. All 46 files:
+      27/46 exactly 30/1 (others 29.97 ×6, 29.97-as-2997/100 ×3, 25 ×3, 24 ×2,
+      23.976 ×2, 29.9954, 29.999, 29.948); 45/46 CFR (vfrdet 0 + ≤2 PTS
+      durations), sole VFR 32.mp4. boards.json: exact_time object + exact fps
+      per board (slug-keyed; 12/13 on 12v/13v), all 113 shot frames fields
+      re-derived as exact integers (tilde retired), duration_s = PTS duration
+      (Parrish 59→59.293 at 29.97; IYB 47→46.542 at 24). BPM qualifier from
+      R0 §5 added to signature.bpm + rendered. SSIM RECONCILIATION CLOSED:
+      stored Phase 1 loop values irreproducible under every tested variant
+      (4 last-frame offsets × 2 grayscale SSIM, ΔE2000/ΔE76, panel pairs;
+      IYB stored ΔE 57.83 vs 21.84 on all frame variants) — corrected on all
+      19 boards to the retained P17 re-implementation, noted in boards.json
+      loop_reconciliation; flips: Perez seamless→no loop (0.897/5.46),
+      ALBY no loop→seamless (0.906/4.41). Loop lengths re-derived from PTS
+      in loop-metrics.json. Live-verified by screenshot this run.
 - [ ] V4-2 cut scores: ffmpeg score series (3 thresholds) + PySceneDetect
       Content/Adaptive/Threshold + human verdict per boundary; "zero cuts at 0.35" retired
 - [ ] V4-3/V4-5 Cinemetrics tables (shots/beats/events separate; n/ASL/median/SD/sequence;
