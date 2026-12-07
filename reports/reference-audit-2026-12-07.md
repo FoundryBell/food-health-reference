@@ -64,6 +64,45 @@ URLs themselves. Verdicts below are from the pages, not from the proposals' summ
 - PySceneDetect docs landing page: version index only; detector specifics rest on the
   GitHub/docs deeper pages (queued for R0).
 
+## Supplement — remaining links pulled in the work-plan chat (2026-12-07 00:56 CT)
+Pulled first-hand there: OTIO docs (0.18.1), librosa beat_track docs (0.11.0),
+YouTube Help Shorts views page, videocr-PaddleOCR README, C21/FRAPA "What is a
+format?", C2PA Technical Specification 1.3. ELAN (mpi.nl) failed fetch twice —
+still NOT verified first-hand; R0 must read the ELAN manual via the live browser
+before V4-4/V4-8 rely on tier-type or compare-annotator specifics.
+- OTIO: native objects include Transitions, Markers, Gaps, Stacks and nested
+  compositions, and its time model is rate-dependent RationalTime — so an OTIO
+  export inherits V4-1's exact rates (right seconds + wrong rate = wrong timeline),
+  and tiers should map to native objects where they exist, not all into metadata.
+- librosa beat_track: defaults are start_bpm=120, tightness=100, trim=True, with a
+  log-normal tempo prior; hop 512 @ sr 22050 quantises the beat grid to ~23 ms.
+  Two consequences: (a) the P14A "moderate 90-110" clustering may be partly a prior
+  artefact — BPM claims need a sensitivity re-run (varied start_bpm / prior) before
+  they are cited; (b) cut-to-beat offsets below ~23 ms are quantisation noise.
+- videocr-PaddleOCR README, verbatim warnings: "The OCR process can be very slow
+  on CPU. Running with paddlepaddle-gpu is recommended" — on this CPU-only box that
+  is a feasibility red flag for full-corpus OCR; conf_threshold (default 75)
+  DISCARDS words silently, so OCR word counts are threshold-dependent and the
+  thresholds must be logged per run; default crop is the bottom third of frame,
+  which misses centre-frame karaoke text — crop/fullframe is a per-board coding
+  decision. Its similar_image_threshold dedup is a change detector in its own
+  right and should be reconciled with V4-2's scene scores, not run blindly.
+- C2PA spec 1.3 §1.2, verbatim: the specifications "SHOULD NOT provide value
+  judgments about whether a given set of provenance data is 'good' or 'bad,'
+  merely whether the assertions included within can be validated" — confirms the
+  proposal's framing from the primary text. Manifest states are richer than
+  yes/no/unknown: manifests may be external (referenced, not embedded),
+  assertions may be REDACTED, and Ingredient assertions chain multi-step
+  provenance — log locality + redaction + ingredient count, not just presence.
+- YouTube Help (primary): from 3/31/2025 Shorts views = starts/replays with no
+  minimum watch time; the prior metric is retained as "Engaged views" in
+  Analytics and remains the basis for YPP eligibility — so public view counts
+  and eligibility counts are now two different numbers by design.
+- C21/FRAPA definition (Gurin, 2020): a format is IP that "allows for and guides
+  the replication of the original idea"; the original "may or may not be
+  commercially produced". Element tiering (observed/replicated/tested) should
+  therefore key on repeatability of the element set, not on production history.
+
 ## Dimensions needing more careful integration (the audit's conclusions)
 1. COPY FRAMING: every scale/movement code describes a re-encoded, sometimes excerpted
    copy. Salt's transfer caution + his >10deg movement threshold must govern CAMERA
@@ -95,3 +134,24 @@ URLs themselves. Verdicts below are from the pages, not from the proposals' summ
 10. PRESENTATION AS ANALYSIS: megapicture + t=0 video stack are analytic instruments
     (hook comparison), not display garnish; metadating (every visual carries its
     timestamps) is a board-design rule. (V4-15, P29.)
+11. TEMPO PRIOR BIAS: librosa's defaults (start_bpm 120, tightness 100, tempo prior)
+    can manufacture the "moderate explainer range" they appear to discover. No BPM
+    or bucket claim ships until a sensitivity re-run (varied priors) reproduces it;
+    beat-offset precision floors at the ~23 ms hop quantisation. (P14A, V4-6.)
+12. OCR ECONOMICS + SILENT LOSS: videocr is CPU-slow by its own README, discards
+    sub-threshold words silently, and defaults to a bottom-third crop. OCR scope
+    (which boards, which crop, which thresholds) is a coding decision logged per
+    run — full-corpus OCR may not be feasible on this box at all. (V4-7, R0.)
+13. RATE-DEPENDENT EXPORT: OTIO timelines are RationalTime — V4-4 exports are only
+    as exact as V4-1's rates, and tiers map to OTIO's native Transitions/Markers/
+    Gaps/Stacks before anything goes into metadata. (V4-4 × V4-1.)
+14. MANIFEST STATES: C2PA presence is not binary — embedded vs external vs redacted
+    vs ingredient-chained are different provenance facts, each logged. (V4-12.)
+15. UNVERIFIED REFERENCE: ELAN's own pages failed fetch twice; tier-type and
+    compare-annotator specifics currently rest on the Grzenkowicz & Wildfeuer paper
+    and the proposal's summary. R0 closes this via the live browser or V4-4/V4-8
+    cite ELAN at one remove, labelled. (V4-4, V4-8.)
+16. FORMAT = REPEATABILITY: per FRAPA/C21, tiering keys on whether an element set
+    can guide replication, not on whether a variant was commercially produced —
+    "tested" means a variant lacking the element exists in the corpus, nothing more.
+    (V4-14.)

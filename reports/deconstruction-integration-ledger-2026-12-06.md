@@ -162,10 +162,40 @@ with videos/21–28.mp4 (slug is the only join key from now on); PySceneDetect,
 WhisperX, inaSpeechSegmenter/inaVAMOS and PaddleOCR are NOT installed on this
 CPU-only box — feasibility is R0's job, with named fallbacks.
 
-- [ ] R0 RESEARCH GATE (first, ~4 runs): verify all 15 proposals' sources first-hand;
+- [x] R0 RESEARCH GATE (first, ~4 runs): verify all 15 proposals' sources first-hand;
       tool feasibility tests (PySceneDetect / inaVAMOS / WhisperX / videocr-PaddleOCR)
       on one small file each; ffprobe + field-defect audit of all 46 files.
       NOTHING implements before R0 closes.
+      REFERENCE AUDIT DONE 2026-12-07 00:50-01:00 (reports/reference-audit-2026-12-07.md
+      + supplement): most sources verified first-hand; five fetch failures recorded
+      (Bordwell POV blocked, ACM 403, Loewenstein PDF unextractable — abstract verified
+      via mirror, VBench PDF timeout, IPTC list JS-rendered → use its JSON); ELAN also
+      unverified (fetch failed twice — read the manual via live browser in R0 or cite
+      at one remove). Citation catch: V4-13's second "VBench" link (arXiv 2602.04939)
+      is SynthForensics, a deepfake-detection benchmark — the drift-saturation claim
+      rests on one partially verified source until R0 re-verifies it. R0 also owes:
+      CLOSED 2026-12-07 01:40 run: full report reports/deconstruction-r0-gate-2026-12-07.md.
+      ELAN manual ch.2 + PySceneDetect 0.7 detector docs + VBench++ (2411.13503) verified
+      first-hand this run; SynthForensics fix confirmed (2602.04939 = deepfake-detection
+      benchmark, no drift content — saturation claim retired, rests on zero verified
+      sources). Feasibility: PySceneDetect 0.7.4 PASS (37.mp4 Content 7 / Adaptive 12 /
+      Threshold 0 cuts; ~0.04x realtime); inaSpeechSegmenter FAIL (TensorFlow+CUDA wheels
+      exceed cell disk, two attempts), inaVAMOS FAIL (same family + research-only licence),
+      WhisperX FAIL (install incomplete in 200 s window) -> faster-whisper fallback,
+      videocr-PaddleOCR FAIL (no matching distribution) -> TEXT tier from human-verified
+      panel text, OCR n/d. Corpus audit (46 files, 137,556 PTS frames): 27/46 exactly
+      30/1; 45/46 CFR by vfrdet+PTS, sole VFR = 32.mp4 (0.005699, 15/2617, r!=avg rate).
+      Field defects: Music n/d 113/113 panels; angle strings mix axes; all frames fields
+      are ~30 fps tilde estimates. LIBROSA SENSITIVITY VERDICT: start_bpm moves tempo on
+      19/19 boards (mean |d| 51.8 BPM, octave neighbours), tightness 10/100/400 changes
+      nothing — stored BPM ships only as 'librosa default-prior estimate, octave-ambiguous'.
+      a librosa sensitivity re-run (P14A used defaults start_bpm 120 / tightness 100 —
+      the moderate-bucket clustering may be a prior artefact; beat offsets floor at
+      ~23 ms hop quantisation); an OCR scope decision (videocr is CPU-slow by its own
+      README, conf_threshold discards words silently, default crop is bottom-third —
+      log crop + thresholds per run); C2PA manifest-state fields (embedded / external /
+      redacted / ingredient count, per spec 1.3); OTIO mapping to native objects
+      (Transitions/Markers/Gaps/Stacks) with RationalTime rates inherited from V4-1.
 - [ ] V4-1 exact time: per-file rates, VFR flag, PTS timeline; TC/DUR re-derived
 - [ ] V4-2 cut scores: ffmpeg score series (3 thresholds) + PySceneDetect
       Content/Adaptive/Threshold + human verdict per boundary; "zero cuts at 0.35" retired
