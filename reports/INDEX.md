@@ -6,7 +6,7 @@ Every report in this folder, grouped by topic, with a one-line summary taken fro
 
 - [academics-and-app-reviewers-2026-12-05-part2.md](academics-and-app-reviewers-2026-12-05-part2.md) — Report Part 2 — Completion of §10–§11, Could Not Verify, Sources Addendum
 - [academics-and-app-reviewers-2026-12-05.md](academics-and-app-reviewers-2026-12-05.md) — Food Ingredient Academics, App Reviewers & Official App Accounts — Expansion Research
-- [academics-and-app-reviewers-synthesis-2026-12-05.md](academics-and-app-reviewers-synthesis-2026-12-05.md) — All sources via browser_search index 2026-12-05. No follower count invented - all counts quoted are as stated in a ci…
+- [academics-and-app-reviewers-synthesis-2026-12-05.md](academics-and-app-reviewers-synthesis-2026-12-05.md) — Synthesis of the academics & app-reviewer research: every follower count is quoted from a cited search result with its date and context — none invented.
 - [account-expansion-2026-12-06.md](account-expansion-2026-12-06.md) — Account expansion — 100 more accounts (2026-12-06)
 - [ai-viral-accounts-2026-12-06.md](ai-viral-accounts-2026-12-06.md) — AI health personas — most viral, added to the watch board 2026-12-06
 - [claude-breakdowns-2026-12-06.md](claude-breakdowns-2026-12-06.md) — Shot-by-shot breakdowns — watched personally by Muse
