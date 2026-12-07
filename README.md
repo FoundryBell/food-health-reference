@@ -19,6 +19,7 @@ This is a **reference archive, not a product**. It is deliberately separate from
 - `data/accounts-index.csv` — index extracted from the account tables in the reports (74 rows): name, section, details as reported, source report. The reports are the source of truth; this CSV is a finding aid.
 - `data/apps-index.csv` — index extracted from the apps report tables (30 rows).
 - `reports/url-repair-apps-index-2026-12-07.md` — URL repair queue item (d): apps-index URLs 4/20 → 18/20, all opened first-hand; GoodGuide defunct and Giki DNS-unresolvable recorded.
+- `reports/url-repair-bare-domains-2026-12-07.md` — URL repair queue item (b): 6/19 viral-DB bare domains resolved to opened documents, 1 claim corroborated, 12 unresolved after documented search; 5 non-viral items dispositioned (examples / homepage-is-the-document).
 - `data/field-guide-index.csv` — index of the Field Guide's named accounts (63 rows after the 2026-12-07 expansion pass: all named entries rowed, 39 with fleet-verified URLs, 24 explicitly URL-less — see reports/url-repair-fieldguide-2026-12-07.md). The full entries live in the Field Guide report itself.
 - `data/accounts-expansion-index.csv` — the expansion accounts behind the board's growth past the original set: name, handle, platform, A–F category, language, followers as dated snapshots, and each account's most viral post.
 - `data/most-viral-index.csv` — one row per boarded account: the board pick and the account's most viral post, with views/likes, metric source, check date and placement reason.
