@@ -831,4 +831,20 @@ adjudications A/B/C binding). MC-01..03 are the standing per-post gate from V5 o
       AMBIENT shots corpus-wide; MF-03 exact fps carried (24.0-30.0).
       boards.json signature.narrative_motion_v5 x19 + boards.html line
       rendered, DOM-verified locally pre-push.
-- [ ] V5-6 Remix, search, friction, provenance, accessibility (RM, SE, FR, PV, AC) + MC-01..03 gate on every recipe
+- [x] V5-6 Remix, search, friction, provenance, accessibility (RM, SE, FR, PV, AC) + MC-01..03 gate on every recipe
+      — DONE 2026-12-07 15:36 run: script ~/workspace/tools/v5_6_remix_search_friction.py;
+      public dataset remix-search-friction-v5.json; full report
+      reports/deconstruction-v5-6-remix-search-friction-2026-12-07.md. Sources:
+      SE-01 (Hootsuite four-layer quote), AC-01 (WCAG 1.2.2), AC-02
+      (accessibility.com, verbatim) and PV-02 (YouTube support 14328491,
+      automatic labels incl. C2PA) VERIFIED first-hand; RM-01/RM-02/SE-02/
+      SE-03/FR-02-primary/PV-01-PDF supplied URLs all HTTP 404; FR-01 ACM 403.
+      RM: original x18, reaction PiP x1, duet/stitch 0; RM-02 n/d x19. SE:
+      primary keyword spoken <=10s on 8 boards; hashtags in record = 1
+      corpus-wide (SE-02 unevaluable); SE-03 question form 5 boards. FR-01:
+      friction-sensitive x1 (ALBY, seamless candidate), resistant x18;
+      FR-02 negative->positive pattern 0/19. PV: V4-12 fields carried, 2.1
+      vocab, platform label n/d x19. AC: tiers 1 x11 / 0 x4 / n/a x4 / 2 x0;
+      speaker ID absent x19. MC gate on all 9 recipes (7 assembled, 2 n/d);
+      MC-03 n/d x9 (no retention curves). boards.json
+      signature.remix_search_friction_v5 x19 + boards.html line rendered.
