@@ -1,0 +1,65 @@
+# Deconstruction integration ledger — 30-proposal framework (opened 2026-12-06, 22:30 CT)
+
+Yogi's order: integrate the full 30-proposal deconstruction framework explicitly and
+granularly; work continuously for 12 hours; do it personally, no delegation.
+Programme: Phase 1 ran in the opening session (all nine blocks checked, 2026-12-06 evening); a scheduled run every ~2 hours advances
+the next phase block, verifies on the live site, files evidence, and reports to the
+originating chat. Each run: read this ledger, take the FIRST unchecked block, finish it,
+check it off with a dated note, commit both repos.
+
+Discipline (unchanged): replace adjectives with instruments; n/d over invention; pipeline
+and provenance claims only from the files themselves or the makers' own documentation;
+every live change screenshot-verified by Muse personally before it is reported.
+
+## Phase 1 — pure computation (opening session, 2026-12-06 evening)
+- [x] P11 scale signature: per-scale ASL + scale transition matrix (top transitions) per board
+- [x] P12 transition coding: mechanical mix + correspondence (high/low) + cognitive function
+      (continuity / elision / fluency-reset / terminal) by stated rules
+- [x] P23 information density: words/s + text events + detected changes (density proxy),
+      dual-channel share, channel-conflict flag (Perez coded conflict by design), pathway class
+- [x] P29 cover metrics: poster colorfulness (Hasler–Süsstrunk) + edge density
+- [x] P17 loop metrics: first/last frame global SSIM + mean ΔE2000 (own implementation), loop class
+- [x] P22 hook: trigger class per board (from the verified record), time-to-first-interrupt
+      (ffmpeg scene timestamps), interrupt density per 10s
+- [x] P15/P19/P20/P21/P28 coded layer: voice provenance, provenance class + C2PA note,
+      accessibility tier by rule, platform tag + completion-design class, remix class
+- [x] Render: boards.html header gains a Signature block per board; Standard section gains
+      the 30-proposal integration map
+- [x] File: deconstruction standard v3 addendum (this framework, citations as supplied)
+
+## Phase 2 — standard library passes (scheduled runs)
+- [ ] P1B/1C loudness done in Phase 1 via ffmpeg loudnorm (LUFS-I + LRA per board) — verify
+      values render; add platform-normalisation note (YouTube ≈ −14 LUFS, TikTok ≈ −15)
+- [ ] P14A BPM: install librosa into a dedicated venv; BPM + BPM bucket + beat-cut alignment
+      (% detected cuts within ±2 frames of a beat) per board; fill signature.bpm
+- [ ] P8 colour: panel-level ΔE2000 drift log for the AI boards (object/character drift,
+      Proposal from the Standard's own gap list) — per-board drift summary into signature
+- [ ] P17 loop: extend loop metrics to all 46 videos (not only the 19 boarded)
+
+## Phase 3 — annotation-protocol passes (scheduled runs)
+- [ ] P13 typography: per-board text-event coding from frames (word count, reveal mode,
+      line count, karaoke vs static) for the flagship boards first, then all 19
+- [ ] P2/P3 motion + jump-cut: camera-primitive coding review against CameraBench-style
+      primitives for flagship boards; jump-cut sub-typing where present
+- [ ] P19/P20 deepen: synthetic-element inventory per AI board (shots/voice/music),
+      accessibility tier review with speaker-ID and non-speech-info fields
+- [ ] P22/P26 hooks + audience: hook survival read per board; comment-sentiment sampling
+      ONLY where comments are publicly readable without login; otherwise n/d, stated
+
+## Phase 4 — structural + outcome layer (scheduled runs)
+- [ ] P30 unified schema: extend all nine recipes on boards.html to the 17-section schema,
+      populated from signatures (n/d where a section has no instrument yet)
+- [ ] P16/P18/P21/P24/P25/P27: completion-design targets per recipe; lifecycle fields
+      (trend age/saturation as n/d-with-reason where no instrument exists); cross-platform
+      parameter split where the same format exists on 2+ platforms; SEO keyword inventories
+      from transcripts + on-screen text; cultural tags per board
+- [ ] Final audit: every signature field on every board traced to an instrument or a stated
+      rule; integration map updated to final state; closing report to Yogi; remove the
+      12-hour job
+
+## Honest limits (recorded at opening)
+- Retention curves (P10), Creative Center trend state (P25) and comment sentiment (P26)
+  require platform-side data not in the local files; they ship as fields with n/d + reason
+  unless a scheduled run finds a lawful public source. No invented values, ever.
+- BPM ships in Phase 2 (librosa not installed at opening); until then signature.bpm reads
+  "pending (Phase 2, librosa)".

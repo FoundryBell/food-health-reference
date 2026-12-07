@@ -27,3 +27,5 @@ This is a **reference archive, not a product**. It is deliberately separate from
 ## Editing
 
 Any AI agent or person editing this archive follows `AGENTS.md` in this repo.
+
+- `reports/deconstruction-framework-v3-2026-12-06.md` + `reports/deconstruction-integration-ledger-2026-12-06.md` — the 30-proposal deconstruction framework integration: computed signatures per board, phased 12-hour programme.
