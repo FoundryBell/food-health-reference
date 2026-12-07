@@ -318,8 +318,28 @@ CPU-only box — feasibility is R0's job, with named fallbacks.
       TEXT channel, labelled. Zack confirmed: zero explicit interrogatives —
       gaps implied (recipe rewording stays in RECIPE HONESTY). boards.html
       Hook & gaps line rendered.
-- [ ] V4-10/V4-11 claim instruments on the garlic set (mDISCERN/GQS/JAMA/PEMAT,
+- [x] V4-10/V4-11 claim instruments on the garlic set (mDISCERN/GQS/JAMA/PEMAT,
       two raters) + CTA as fields (type/keyword/delivery/offer/timestamp)
+      — DONE 2026-12-07 04:36 run: script ~/workspace/tools/v4_10_11_claims_cta.py;
+      public dataset claims-cta.json; full report
+      reports/deconstruction-v4-10-v4-11-claims-cta-2026-12-07.md. Instruments
+      verified first-hand this run from published scoring tables (PMC13593152,
+      PMC13600497); PEMAT-A/V applied as a labelled adapted item subset.
+      Two raters (A strict / B lenient): Krippendorff α 0.843 over 69 paired
+      items (PEMAT-A consensus-coded, excluded). Scores: IHL mDISCERN 2/3,
+      GQS 2/3, PEMAT-U 85.7%, PEMAT-A 25%; FoodActions 3/4, 3/4, 62.5/75.0%,
+      75%; IYB Daily 3/3, 3/3, 71.4%, 0%; AnatomyBite 1/1, 2/2, 71.4/85.7%, 0%.
+      JAMA 0/4 on all four copies (no credentials/references/disclosure/date
+      in any copy). No garlic board names a source; FoodActions' unnamed
+      "Clinical Trial" chart (−11.2 mmHg as drawn) is the only evidence
+      artefact. Engagement correlation n/d (views 1/4 boards, comments 0/19);
+      the proposals' cited values (none; r=0.732 elsewhere) recorded as
+      context only. CTA: 1 of 19 present (FoodieFun follow, 29.92 s,
+      platform-native, channel-promise offer, no keyword); keyword funnels
+      n/d for the boarded set (plan examples are AI-card posts); median
+      3-comments baseline carried with the contrast, no effect claimed.
+      boards.json signature.claims + signature.cta; tiers.json CTA
+      field-coded; boards.html Claims & CTA line rendered.
 - [ ] V4-12/13/14 C2PA + IPTC source-type provenance; similarity-dip seam location +
       hand drift log; comparability fields (dates, followers-at-posting, account
       median + breakout multiple, metric-definition per platform, associational only;
