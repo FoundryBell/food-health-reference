@@ -174,8 +174,24 @@ every live change screenshot-verified by Muse personally before it is reported.
       screenshot-verified.
 
 ## Phase 4 — structural + outcome layer (scheduled runs)
-- [ ] P30 unified schema: extend all nine recipes on boards.html to the 17-section schema,
+- [x] P30 unified schema: extend all nine recipes on boards.html to the 17-section schema,
       populated from signatures (n/d where a section has no instrument yet)
+      — DONE 2026-12-07 08:36 run: script ~/workspace/tools/p30_recipes.py; public
+      dataset recipes-17.json; full report
+      reports/deconstruction-p30-recipes-17-2026-12-07.md. All 9 recipes x all 17
+      sections (Addendum 1 enumeration) = 153 sections, none absent. The 7 boarded
+      recipes populate 15/17 from their representative board's signature; §10
+      Discoverability n/d (SEO inventory is the still-open Phase 4 P24/P26 block)
+      and §16 Lifecycle n/d (no lawful instrument for historical posts), reasons
+      stated per section; sub-field n/ds carried inside populated sections (pitch
+      §4 / OCR §5 / redundancy-proper §8 / Hofstede-Hall §14 / comparability §17).
+      Recipes 7 (Helix²) and 8 (Yang Mun) exemplars are wider-corpus cards, not
+      boarded posts: all 17 sections n/d with that reason. Zack recipe honesty
+      corrections landed with this pass (scale oscillation + within-stage
+      escalation, V4-3; gaps implied, zero explicit interrogatives, V4-9) — the
+      RECIPE HONESTY block stays open on Murch-ordinal rendering + full tiering
+      display. boards.html recipe lines + Standard paragraph rendered,
+      screenshot-verified.
 - [ ] P16/P18/P21/P24/P25/P27: completion-design targets per recipe; lifecycle fields
       (trend age/saturation as n/d-with-reason where no instrument exists); cross-platform
       parameter split where the same format exists on 2+ platforms; SEO keyword inventories
