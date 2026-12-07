@@ -43,3 +43,9 @@ Rhonda Patrick 1.2M IG · Lugavere 1.1M IG · Bulsiewicz 669.7K IG · Food Babe 
 ## Totals after wave 2
 149 accounts (20 main + 8 AI-persona main + 25 video cards in More + 96 rows), 46 videos,
 46/46 transcribed, table 149 rows. Hero corrected 128 -> 149.
+
+## Correction (same evening)
+The splice script's row-insertion regex overshot: all 19 new rows landed one section too low
+(A rows under B's heading, etc.). Caught by a section audit before reporting; every row was
+extracted and re-inserted at the end of its true category, re-verified live (placement audit
+clean, totals unchanged). The cards, table and upgrades were unaffected.
