@@ -20,4 +20,5 @@ Private research archive for Foundry Bell's work on food, ingredients and health
 
 - `reports/` — the research itself (see its INDEX.md).
 - `data/` — account, app and field-guide indexes (CSV).
-- `watch-board/` — the board's local media and page copy kept with the research.
+- `watch-board/` — a frozen early snapshot of the board page and its local media, kept as filed. Not the current board — the live board (link above) is canonical.
+- `data/INDEX.md` — what each of the ten data CSVs holds, in one line each.
