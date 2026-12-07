@@ -70,7 +70,26 @@ every live change screenshot-verified by Muse personally before it is reported.
       AI board; human ALBY 0.73 is the floor), so the log is scene-inclusive global
       colour and does NOT prove object/character drift: object_character_drift ships as
       n/d in every signature (no object/face tracking instrument in the local files).
-- [ ] P17 loop: extend loop metrics to all 46 videos (not only the 19 boarded)
+- [x] P17 loop: extend loop metrics to all 46 videos (not only the 19 boarded)
+      — DONE 2026-12-07 00:36 run: script ~/workspace/tools/loop_all46_pass.py
+      (whisper-venv numpy+PIL, ffmpeg frame extraction); full report
+      reports/deconstruction-p17-loop-all46-2026-12-07.md; dataset
+      loop-metrics.json in the public repo. Instrument stated in full because
+      the Phase 1 generating script was not retained in either repo: first
+      decoded frame vs frame at sseof −0.1s, global (single-window) SSIM on
+      luma-mean grayscale, mean per-pixel CIEDE2000 at native resolution;
+      class rule SSIM ≥0.90 AND ΔE ≤10 (derived from Phase 1's own Perez/ALBY
+      calls). All 46 measured: SSIM −0.246 (34) to 0.906 (06); ΔE 3.37 (31,
+      Glucose Goddess) to 47.72 (08). Seamless candidates 2/46: 06 ALBY
+      (0.906/4.41) and 44 Dr. Ken Berry (0.900/5.05) — both long fixed-camera
+      files, frame-return measured, not proven loop engineering. Against
+      stored Phase 1 values: mean |ΔSSIM| 0.111, mean |ΔΔE| 4.39 (max 35.99,
+      IYB Daily); class flips on exactly 2 borderline boards (Perez 0.897 vs
+      stored 0.943; ALBY 0.906 vs stored 0.881) — stored signature.loop values
+      NOT overwritten; both instruments filed side by side. Loop length (= file
+      duration) now carried per video in the dataset; predicted replay
+      multiplier ships n/d (no conversion instrument in the local files), so
+      the P17-completion amendment below is half-closed by this run.
 
 ## Phase 3 — annotation-protocol passes (scheduled runs)
 - [ ] P13 typography: per-board text-event coding from frames (word count, reveal mode,
@@ -114,6 +133,11 @@ now every 30 minutes (Yogi's order, same message).
       (original / licensed library / trending original sound), cross-domain spread flag —
       with the Phase 2 BPM pass.
 - [ ] P17 completion: loop length (s) + predicted replay multiplier (1x/2x/3x+) — Phase 2.
+      PARTIAL 2026-12-07 00:36: loop length (= file duration) now carried for
+      all 46 videos in loop-metrics.json; predicted replay multiplier remains
+      n/d — no SSIM/ΔE→replay conversion instrument exists in the local files
+      (report: deconstruction-p17-loop-all46-2026-12-07.md). Block stays open
+      on the multiplier half only.
 - [ ] P23 upgrade: redundancy index proper = % shots where speech AND text AND visual
       action carry the SAME proposition (three-channel), plus working-memory load = count
       of concurrent channels carrying novel information — Phase 3 annotation.
@@ -125,6 +149,42 @@ now every 30 minutes (Yogi's order, same message).
       class; comment-derived format signal (sequel / tutorial / rebuttal asks) — Phase 4.
 - [ ] P30: the 17 schema sections are enumerated in the standard v3 addendum; recipes are
       not "extended" until all 17 exist per recipe (n/d allowed, absence is not) — Phase 4.
+
+## V4 amendment — fifteen proposals, dependency order (Yogi, 2026-12-07 00:39 CT)
+
+Full plan: goal workspace files/deconstruction-v4-work-plan-2026-12-07.md.
+V4 preempts Phase 3/4 and defers the P17 loop extension until V4-1/V4-2 land
+(exact time + cut scores are the foundation every other metric derives from).
+Verified by Muse before planning (2026-12-07 00:40): boards.json assumes 30 fps
+but 21.mp4 is 24/1 (01 = 29.97, 12 = 2997/100) — frame counts on 24 fps files are
+overstated 25%; slug `id` exists per boarded post but display numbers 21–28 collide
+with videos/21–28.mp4 (slug is the only join key from now on); PySceneDetect,
+WhisperX, inaSpeechSegmenter/inaVAMOS and PaddleOCR are NOT installed on this
+CPU-only box — feasibility is R0's job, with named fallbacks.
+
+- [ ] R0 RESEARCH GATE (first, ~4 runs): verify all 15 proposals' sources first-hand;
+      tool feasibility tests (PySceneDetect / inaVAMOS / WhisperX / videocr-PaddleOCR)
+      on one small file each; ffprobe + field-defect audit of all 46 files.
+      NOTHING implements before R0 closes.
+- [ ] V4-1 exact time: per-file rates, VFR flag, PTS timeline; TC/DUR re-derived
+- [ ] V4-2 cut scores: ffmpeg score series (3 thresholds) + PySceneDetect
+      Content/Adaptive/Threshold + human verdict per boundary; "zero cuts at 0.35" retired
+- [ ] V4-3/V4-5 Cinemetrics tables (shots/beats/events separate; n/ASL/median/SD/sequence;
+      scale shares per shot AND per second) + field redefinitions (SIZE ratio + cut-lines,
+      CAMERA split, ANGLE 3 axes, TRANS = 4 relations + join mechanism, Murch ordinal)
+- [ ] V4-4 tiers SHOT/BEAT/SPEECH/TEXT/MUSIC-SFX/INSET/CTA, ELAN-typed; OTIO export
+      with namespaced metadata; slug-keyed throughout
+- [ ] V4-6/V4-7 sound tier (segmentation, word alignment, ebur128 ducking, cut-to-beat
+      offset, audio-source field) + OCR text tier aligned to speech, human-verified
+- [ ] V4-8/V4-9 hook codebook (3 channels, 0–3 s, two coders, alpha reported) +
+      curiosity gap ledger (opened/closed/payoff; spoken-form test for "explicit")
+- [ ] V4-10/V4-11 claim instruments on the garlic set (mDISCERN/GQS/JAMA/PEMAT,
+      two raters) + CTA as fields (type/keyword/delivery/offer/timestamp)
+- [ ] V4-12/13/14 C2PA + IPTC source-type provenance; similarity-dip seam location +
+      hand drift log; comparability fields (dates, followers-at-posting, account
+      median + breakout multiple, metric-definition per platform, associational only;
+      recipe elements tiered observed/replicated/tested)
+- [ ] V4-15 megapicture outputs (shot strip + tier lanes + t=0 hook stack) + final audit
 
 ## Honest limits (recorded at opening)
 - Retention curves (P10), Creative Center trend state (P25) and comment sentiment (P26)
