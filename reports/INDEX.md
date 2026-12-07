@@ -25,6 +25,7 @@ Every report in this folder, grouped by topic, with a one-line summary taken fro
 ## Storyboards & the deconstruction programme
 
 - [deconstruction-framework-v3-2026-12-06.md](deconstruction-framework-v3-2026-12-06.md) — Deconstruction framework v3 — the 30-proposal integration (2026-12-06)
+- [deconstruction-causal-layer-2026-12-07.md](deconstruction-causal-layer-2026-12-07.md) — Causal layer + scope rule — per-board predicted effects as labelled hypotheses, derived from the measured signature fields
 - [deconstruction-integration-ledger-2026-12-06.md](deconstruction-integration-ledger-2026-12-06.md) — Deconstruction integration ledger — 30-proposal framework (opened 2026-12-06, 22:30 CT)
 - [deconstruction-p13-typography-2026-12-07.md](deconstruction-p13-typography-2026-12-07.md) — P13 typography — per-shot text coding, all 19 boards (2026-12-07)
 - [deconstruction-p14a-bpm-2026-12-06.md](deconstruction-p14a-bpm-2026-12-06.md) — P14A BPM pass — librosa tempo + beat-cut alignment (2026-12-06)
@@ -80,4 +81,4 @@ Every report in this folder, grouped by topic, with a one-line summary taken fro
 - [v4-2-data/](v4-2-data/) — Folder of supporting data files.
 - [watch-board-utility-review-2026-12-06.md](watch-board-utility-review-2026-12-06.md) — Watch board utility review — 2026-12-06 (evening)
 
-60 entries indexed.
+61 entries indexed.
