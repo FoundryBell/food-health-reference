@@ -377,7 +377,20 @@ CPU-only box — feasibility is R0's job, with named fallbacks.
       boards.json signature.provenance_v4 + signature.comparability ×19,
       signature.drift_v4 ×9; boards.html render line + standard paragraph;
       live dataset verified served + page screenshot this run.
-- [ ] SHOT-ANALYSIS v3 hand-coding, remaining boards (added 2026-12-07 04:45 CT on Yogi's order): function / Murch / Block / gap coding for the 72 shots of the 12 non-flagship boards, same codebook as reports/shot-analysis-v3-2026-12-07.md, plus speaker-visibility coverage notation (straight/wavy) per speech shot. Measured layer (palette, speech coverage, boundary score, text items) is already live on all 113 panels.
+- [x] SHOT-ANALYSIS v3 hand-coding, remaining boards (added 2026-12-07 04:45 CT on Yogi's order): function / Murch / Block / gap coding for the 72 shots of the 12 non-flagship boards, same codebook as reports/shot-analysis-v3-2026-12-07.md, plus speaker-visibility coverage notation (straight/wavy) per speech shot. Measured layer (palette, speech coverage, boundary score, text items) is already live on all 113 panels.
+      — DONE 2026-12-07 06:06 run: script ~/workspace/tools/shot_analysis_remaining.py;
+      public dataset shot-analysis-remaining.json; full report
+      reports/deconstruction-shot-analysis-remaining-2026-12-07.md. All 72 coded:
+      DEMONSTRATE 21, HOOK 11, PAYOFF 11, INSTRUCT 9, EVIDENCE 7, REVEAL 5,
+      ESTABLISH 4, REACT 2, AMBIENT 2; Murch STORY 35 / first frame 12 /
+      EMOTION 11 / RHYTHM 7 / CONT 7. Coverage added for ALL 113 shots
+      (flagship 41 included): straight 53, wavy 42, none 18; boards.html
+      renders a Coverage row per panel. Discrepancies filed, not hidden:
+      TardiBabe (4 shots) + Yuka (2) carry aligned song vocals where panel
+      sound reads "No speech" — coverage follows the aligned record (wavy);
+      Smart Food SH6 panel dialogue with 0 aligned words in span — coverage
+      from the dialogue record. Swarm DEMONSTRATE share: 14/21 shots across
+      InsideYourBody / AnatomyBite / FoodActions.
 - [x] V4-15 megapicture outputs (shot strip + tier lanes + t=0 hook stack) + final audit
       — DONE 2026-12-07 05:36 run (V4-layer audit; the programme final audit
       stays with the Phase 4 Final audit block — Phase 3/4, SHOT-ANALYSIS
