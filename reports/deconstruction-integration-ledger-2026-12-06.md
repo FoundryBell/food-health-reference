@@ -186,6 +186,20 @@ CPU-only box — feasibility is R0's job, with named fallbacks.
       recipe elements tiered observed/replicated/tested)
 - [ ] V4-15 megapicture outputs (shot strip + tier lanes + t=0 hook stack) + final audit
 
+
+## Triple-check blocks (added 2026-12-07 00:45, from Addendum 2 of the v3 standard)
+- [ ] P20 RECODE: accessibility tiers recomputed to the proposal's 0-3 definitions
+      (speaker ID + non-speech info as discriminators) from panel evidence.
+- [ ] P15 DEEPEN: pitch register (librosa pyin F0 median) + prosodic variability (F0
+      dispersion) per spoken board; fill voice fields computationally.
+- [ ] P11 MATRIX: full scale transition matrices per board (not top-3) in boards.json.
+- [ ] RECIPE HONESTY (Phase 4, pulled forward as a note): element tiering
+      (observed n=1 / replicated >=3 / tested) on all nine recipes; Zack recipe reworded
+      (scale oscillation within stages; gaps implied, per the gap ledger); Murch reframed
+      as ordinal; metric-definition field per boarded post (V4-14).
+- [ ] P22 RELIABILITY LABEL: hook_trigger rendered as interpretive until the V4-8
+      codebook pass lands; align classes with the Estonian-study types where they map.
+
 ## Honest limits (recorded at opening)
 - Retention curves (P10), Creative Center trend state (P25) and comment sentiment (P26)
   require platform-side data not in the local files; they ship as fields with n/d + reason
