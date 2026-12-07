@@ -40,8 +40,20 @@ every live change screenshot-verified by Muse personally before it is reported.
       range −1.93 dB (Zack, loudest) to +11.95 dB (Perez, quietest); only 3/19 boards are
       louder than −14 (Zack −1.93, Yuka −0.65, AnatomyBite −0.15); TikTok Δ = YouTube Δ − 1
       throughout. Note + per-board Δ now render on boards.html.
-- [ ] P14A BPM: install librosa into a dedicated venv; BPM + BPM bucket + beat-cut alignment
+- [x] P14A BPM: install librosa into a dedicated venv; BPM + BPM bucket + beat-cut alignment
       (% detected cuts within ±2 frames of a beat) per board; fill signature.bpm
+      — DONE 2026-12-06 23:36 run: librosa 1.0.1 in ~/workspace/tools/librosa-venv;
+      script ~/workspace/tools/bpm_pass.py; full report
+      reports/deconstruction-p14a-bpm-2026-12-06.md. All 19 boards measured on the
+      board copies' full audio mix (stated caveat: speech+music, not an isolated stem).
+      BPM range 89.1 (Parrish, slow) to 184.6 (IHL, fast); buckets 1 slow / 11 moderate /
+      6 upbeat / 1 fast. Cuts re-derived with ffmpeg scene 0.35 (verified against stored
+      interrupt metrics: Parrish 11.678s/16 cuts, Smart Food 0.166s/5, Carvalho 111 vs
+      110.9 implied). Alignment: Yuka 66.7% (2/3), Smart Food 60.0% (3/5), IHL and
+      MassSpec 50.0%, Parrish lowest 12.5% (2/16); n/d on Zack/InsideBody/Perez
+      (0 cuts detected — matches their null first-interrupt). signature.bpm is now an
+      object (value/bucket/alignment/counts/instrument) and renders in the Sound line
+      on boards.html, screenshot-verified live this run.
 - [ ] P8 colour: panel-level ΔE2000 drift log for the AI boards (object/character drift,
       Proposal from the Standard's own gap list) — per-board drift summary into signature
 - [ ] P17 loop: extend loop metrics to all 46 videos (not only the 19 boarded)
