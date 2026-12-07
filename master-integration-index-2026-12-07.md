@@ -50,3 +50,5 @@ Rule from this audit forward: no branch counts as "integrated" until its PR is m
 2. Every new sweep: full report in reports/ first, then extend the CSV index, then a README line — same PR (AGENTS.md §6, §8).
 3. Full URLs always; a URL not opened is marked UNVERIFIED, never completed by pattern.
 4. Update this index in the same PR whenever a report lands or a PR merges.
+
+Update 2026-12-07 (05:36 run): V4-15 megapicture landed — the LAST V4 block: reports/deconstruction-v4-15-megapicture-2026-12-07.md in this repo; public megapicture.json + megapicture-audit.json + megapicture.html + 318 boundary frames under megapicture/; signature.megapicture on all 19 boards. All V4 blocks (R0, V4-1…V4-15) are now checked off; remaining programme work is Phase 3/4 blocks, the SHOT-ANALYSIS v3 remainder (72 shots), triple-check blocks (P20 RECODE, P15 DEEPEN, RECIPE HONESTY, CAUSAL-LAYER SCOPE RULE), then V5-1…V5-6 and the URL repair queue. gh CLI still unauthenticated in this shell — open-PR state checked by git fetch/branch ancestry only (no new branches beyond the known list). URL repair queue: no items closed this run (the V4-15 block took the run).
