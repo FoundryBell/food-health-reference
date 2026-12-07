@@ -92,8 +92,25 @@ every live change screenshot-verified by Muse personally before it is reported.
       the P17-completion amendment below is half-closed by this run.
 
 ## Phase 3 — annotation-protocol passes (scheduled runs)
-- [ ] P13 typography: per-board text-event coding from frames (word count, reveal mode,
+- [x] P13 typography: per-board text-event coding from frames (word count, reveal mode,
       line count, karaoke vs static) for the flagship boards first, then all 19
+      — DONE 2026-12-07 06:36 run: script ~/workspace/tools/p13_typography.py;
+      public dataset typography.json; full report
+      reports/deconstruction-p13-typography-2026-12-07.md. All 113 shots coded
+      from the human panel text record under stated rules (flagship-first order
+      superseded by coding all 19 in one pass): 82 shots carry text, 31 none;
+      136 verbatim segments, 572 verbatim words; word count n/d on 6 shots whose
+      record is a caption-process note only. Reveal (shots): sequential static
+      segments 24, static single segment 27, static line caption 13, embedded
+      UI/document 8, karaoke word-by-word 7 (all stated in the record), persistent
+      static 3. Reading time at a stated 20 cps vs the V4-1 dwell upper bound:
+      exactly 1 shot exceeds it (Yuka shot 2: 142 chars, 7.1 s needed vs 6.0 s).
+      P11C reference bands = 26.2% of frame on every vertical copy (geometric
+      share, not rendered chrome); landscape copies (Carvalho, FoodActions) n/d.
+      Line count / contrast / stroke / per-item safe-zone violation ship n/d
+      with reasons (no line breaks or text positions in the panel record; no
+      OCR/segmentation instrument passed R0). boards.json signature.typography
+      x19 + boards.html Typography line rendered, screenshot-verified.
 - [ ] P2/P3 motion + jump-cut: camera-primitive coding review against CameraBench-style
       primitives for flagship boards; jump-cut sub-typing where present
 - [ ] P19/P20 deepen: synthetic-element inventory per AI board (shots/voice/music),
@@ -127,8 +144,14 @@ now every 30 minutes (Yogi's order, same message).
       satisfy the framework. Add per-board predicted-effect lines in Phase 3, sourced.
 - [ ] P11C vertical-axis position code: per board, where eyes/hands/text sit in the 9:16
       frame against safe-zone bands (top 180-220px UI zone, 80-100px side margins) — Phase 3.
-- [ ] P13 full text coding: word count, reveal mode, line count, contrast, stroke presence,
+- [x] P13 full text coding: word count, reveal mode, line count, contrast, stroke presence,
       safe-zone violation flag + % frame under UI chrome — Phase 3 (flagship first).
+      — DONE 2026-12-07 06:36 run with the Phase 3 P13 block above: word count,
+      reveal mode and karaoke-vs-static coded on all 113 shots; % frame under
+      the P11C reference bands computed geometrically (26.2% vertical copies,
+      n/d landscape); line count, contrast, stroke presence and the per-item
+      safe-zone violation flag ship n/d with reasons stated in typography.json
+      and the P13 report (the amendment's fields are answered, not skipped).
 - [ ] P14B structural fit: hook's musical section (intro/drop/chorus), sound provenance
       (original / licensed library / trending original sound), cross-domain spread flag —
       with the Phase 2 BPM pass.
