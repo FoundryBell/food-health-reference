@@ -1581,3 +1581,23 @@ adjudications A/B/C binding). MC-01..03 are the standing per-post gate from V5 o
       only — no new PRs; gh CLI still unauthenticated. Block stays
       OPEN on (a)-verification for 13 rows and GitHub-side PR
       state listing.
+      — 2026-12-08 12:36 run: URL queue item (a) verification pass 38
+      DONE as a sub-part (report:
+      reports/url-repair-fieldguide-verify38-2026-12-07.md):
+      0 of the remaining 8 searchable rows resolved on fresh
+      combinations (descriptive caffeine + brain/gut + AI
+      animation for 3DBioScience; quoted name + garlic +
+      allicin + animation for Ben Cavanie; quoted name +
+      Snapchat + food superheroes + donut for Health Mantra
+      Ai; quoted name + handle + dietitian for Emine Nur
+      ERDEM; quoted "Lexi S" + TikTok + nutrition + ingredient
+      quality + clean living — again only Lexi Noel / Davidson /
+      Jacoby / Vrachalus / Lobb material, kept distinct;
+      native-language Douyin queries for the 3 Douyin rows).
+      Verified URLs stay 50/63, URL-less stay 13 (3 structural +
+      2 guide-barred + 8 awaiting, at the opened-source evidence
+      limit after thirty-eight passes). GitHub-side PR listing
+      re-checked via git protocol: refs/pull heads for PRs #1-#6
+      only — no new PRs; gh CLI still unauthenticated. Block stays
+      OPEN on (a)-verification for 13 rows and GitHub-side PR
+      state listing.
