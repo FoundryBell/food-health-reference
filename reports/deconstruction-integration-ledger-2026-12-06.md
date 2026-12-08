@@ -234,6 +234,117 @@ every live change screenshot-verified by Muse personally before it is reported.
       GitHub-side PR listing (gh CLI unauthenticated in shell). Queue item
       (d) apps-index STARTED this run (url columns; 4 opened official
       pages). Job NOT removed.
+      — 2026-12-07 16:36 run: URL queue item (a) indexing pass DONE
+      (report: reports/url-repair-fieldguide-2026-12-07.md):
+      field-guide-index.csv 28 -> 63 rows (all named guide entries),
+      verified URLs 19 -> 39 (expansion-index + boards.json sources only,
+      never handle-constructed); 24 rows explicitly URL-less with reasons
+      (3 structural networks/lists, 2 guide-barred UNCONFIRMED, rest await
+      a first-hand verification pass). Spot-verified this run: Izzy
+      Gartner profile opened (198,844 followers); Lance Creato Snapchat
+      URL opened — visible content does NOT match the guide's skeleton
+      description, identity UNCONFIRMED, recorded in the row. Block stays
+      OPEN on (a)-verification for 24 rows, (b) bare domains, (d)
+      apps-index 4/20, and GitHub-side PR listing.
+      — 2026-12-07 17:06 run: URL queue item (d) apps-index DONE
+      (report: reports/url-repair-apps-index-2026-12-07.md):
+      data/apps-index.csv named apps with verified URLs 4/20 -> 18/20,
+      every new URL opened first-hand this run (14 added: Fooducate,
+      Think Dirty, ZOE, MyFitnessPal, Bobby Approved + QuelProduit via
+      their official Google Play listings, Fig, Spoonful, Sift,
+      CodeCheck, Buycott, CSPI Chemical Cuisine, INCI Beauty, Olive).
+      Two rows stay URL-less with reasons: GoodGuide defunct (shut down
+      2020-06-01, verified this run) and Giki Badges (badges.giki.earth
+      cited in two opened pages but DNS-unresolvable in both the text
+      fetch and the live browser this run — not counted as opened).
+      Block stays OPEN on (a)-verification for 24 rows, (b) bare
+      domains, and GitHub-side PR listing.
+      — 2026-12-07 19:36 run: URL queue item (a) verification pass 5
+      DONE as a sub-part (report:
+      reports/url-repair-fieldguide-verify5-2026-12-07.md):
+      0 of the remaining 10 searchable rows resolved on new angles
+      (native-language queries for the 3 Douyin rows — Tang Lizhi,
+      Pengpeng, Yawei Health; quoted-name/description for the other
+      7). One near-match documented and NOT counted: a YouTube Short
+      whose description matches 3DBioScience's guide sequence point
+      for point was opened first-hand, but the opened page carries
+      no channel attribution, so identity is unconfirmed. Verified
+      URLs stay 48/63, URL-less stay 15 (3 structural + 2
+      guide-barred + 10 awaiting). CSV unchanged. GitHub-side PR
+      listing partially checked via git protocol: git ls-remote
+      lists refs/pull heads for PRs #1–#6 only — no new PRs exist;
+      gh CLI still unauthenticated, PR state listing still
+      unavailable. Block stays OPEN on (a)-verification for 15
+      rows, the branch-to-main merge of passes 1–5, and GitHub-side
+      PR state listing.
+      — 2026-12-07 19:06 run: URL queue item (a) verification pass 4
+      DONE as a sub-part (report:
+      reports/url-repair-fieldguide-verify4-2026-12-07.md):
+      0 of the remaining 10 searchable rows resolved — documented
+      description-searches found no identity-matching document for
+      any (3DBioScience, Ben Cavanie, Health Mantra Ai, Emine Nur
+      ERDEM, Alyona Hangri, Tang Lizhi, Pengpeng, Yawei Health,
+      Deivison, Lexi S. — the Lexi S. search surfaced only Lexi Noel
+      material, kept distinct, not reused). Verified URLs stay
+      48/63, URL-less stay 15 (3 structural + 2 guide-barred + 10
+      awaiting). CSV unchanged. GitHub-side PR listing re-checked:
+      gh CLI still unauthenticated. Block stays OPEN on
+      (a)-verification for 15 rows and GitHub-side PR listing;
+      passes 1–3 (+ this pass) sit on branch
+      url-repair-fieldguide-verify2-2026-12-07, not archive main.
+      — 2026-12-07 18:36 run: URL queue item (a) verification pass 3
+      DONE as a sub-part (report:
+      reports/url-repair-fieldguide-verify3-2026-12-07.md):
+      field-guide-index.csv verified URLs 45 -> 48 of 63, URL-less
+      18 -> 15, every new URL from a page opened first-hand this run
+      (@human_science_hub TikTok garlic video — author confirmed on
+      the opened page; Lexi Noel Substack "Boycott the Yuka App"
+      matching her Yuka-oversimplification critique; Gida Dedektifi
+      via the Turkish Minute article matching the guide's
+      label-analysis + recently-restricted description; no profile
+      URL constructed from a handle). 10 rows searched and left
+      unresolved with reasons (3DBioScience, Ben Cavanie, Health
+      Mantra Ai, Emine Nur ERDEM, Deivison, Tang Lizhi, Pengpeng,
+      Yawei Health, Alyona Hangri, Lexi S.). Remaining 15 = 3
+      structural + 2 guide-barred UNCONFIRMED + 10 awaiting a
+      verification pass. GitHub-side PR listing re-checked this run:
+      gh CLI still unauthenticated in shell ("You are not logged
+      into any GitHub hosts"). Block stays OPEN on (a)-verification
+      for 15 rows and GitHub-side PR listing.
+      — 2026-12-07 18:06 run: URL queue item (a) verification pass 2
+      DONE as a sub-part (report:
+      reports/url-repair-fieldguide-verify2-2026-12-07.md):
+      field-guide-index.csv verified URLs 39 -> 45 of 63, URL-less
+      24 -> 18, every new URL from a page opened first-hand this run
+      (Cuina Lab official site https://www.cuinalab.com/ via the
+      Fundacion Bankinter profile; identifying documents opened for
+      Giulia Biondi — MDPI article naming @bilanciamo, Stephanie
+      Grasso — Health Digest interview matching 2.1M/labels, Violette
+      Babocsay — Doctissimo, Andrea Filipponi — his own YouTube video,
+      Herve This — ckbk profile; no profile URL constructed from a
+      handle). 3DBioScience searched, not identifiable, left URL-less.
+      Remaining 18 = 3 structural + 2 guide-barred UNCONFIRMED + 13
+      awaiting a verification pass. GitHub-side PR listing re-checked
+      this run: gh CLI still unauthenticated in shell ("You are not
+      logged into any GitHub hosts"). Block stays OPEN on
+      (a)-verification for 18 rows and GitHub-side PR listing.
+      — 2026-12-07 17:36 run: URL queue item (b) bare domains DONE as a
+      resolution pass (report:
+      reports/url-repair-bare-domains-2026-12-07.md): 6/19 viral-DB bare
+      domains resolved to documents opened first-hand (APU PurposePresets
+      Leveler page; SoyJB −16 LUFS page, description verbatim; TUNI
+      Narrare Annual Report 2025 PDF listing Georgakopoulou's formatted-
+      narratives lecture; EBSCO entry resolved via the publisher page of
+      the same Narrative Works article; comfy.icu seamless-loop extension
+      page; UNILAB 145/160/180 wpm source work opened at WAC). Netflix
+      20 CPS claim corroborated, Antwerp repository copy unfound. 12
+      unresolved after documented description-search (MSCC, CiteSeerX,
+      SnapOtter, UFC, Aalto x2, Taipei, Alliance, Khan Academy, Esoteric
+      x2, NYT, SkillsMP) — left bare, never substituted. The 4
+      reference-audit-framework domains are prose examples of the problem,
+      not citations; the storyboard exposure-sheet homepage is itself the
+      document. Block stays OPEN on (a)-verification for 24 rows and
+      GitHub-side PR listing.
 
 
 ## Careful re-read amendments (Yogi, 2026-12-06 22:37 — "Read what I wrote very carefully")
