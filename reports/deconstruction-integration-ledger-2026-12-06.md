@@ -277,6 +277,18 @@ every live change screenshot-verified by Muse personally before it is reported.
       unavailable. Block stays OPEN on (a)-verification for 15
       rows, the branch-to-main merge of passes 1–5, and GitHub-side
       PR state listing.
+      — 2026-12-07 20:06 run: branch-to-main merge DONE as a sub-part:
+      branch url-repair-fieldguide-verify2-2026-12-07 (passes 1-5: (a)
+      indexing + verify2-5, (b) bare domains, (d) apps-index) merged to
+      archive main (merge commit 369a30a, 13 files, 635 insertions);
+      verified present on main post-merge: all 7 url-repair reports,
+      data/field-guide-index.csv 63 rows with 48 http URLs (48/63),
+      data/apps-index.csv 30 rows. Master index updated in the same
+      push. Block stays OPEN on (a)-verification for 15 rows (3
+      structural + 2 guide-barred + 10 at the opened-source evidence
+      limit after passes 4+5 returned 0) and GitHub-side PR state
+      listing (gh CLI still unauthenticated; git ls-remote shows
+      refs/pull heads for PRs #1-#6 only, no new PRs).
       — 2026-12-07 19:06 run: URL queue item (a) verification pass 4
       DONE as a sub-part (report:
       reports/url-repair-fieldguide-verify4-2026-12-07.md):
