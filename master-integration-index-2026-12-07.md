@@ -11,6 +11,7 @@ academics-and-app-reviewers-2026-12-05 (+ part2, + synthesis) · social-accounts
 Plus: README.md, AGENTS.md, taxonomy.md, data/ (accounts-index.csv, apps-index.csv, field-guide-index.csv + programme data), watch-board/.
 
 Update 2026-12-07 (18:06 run): URL repair queue item (a) verification pass 2 landed on branch `url-repair-fieldguide-verify2-2026-12-07`: reports/url-repair-fieldguide-verify2-2026-12-07.md in this repo; data/field-guide-index.csv verified URLs 39 → 45 of 63 (Cuina Lab official site + identifying documents opened first-hand for Giulia Biondi, Stephanie Grasso, Violette Babocsay, Andrea Filipponi, Hervé This; no URL constructed from a handle); URL-less 24 → 18 (3 structural, 2 guide-barred, 13 awaiting). Ledger Final audit block updated, stays open on those 18 rows + GitHub-side PR listing (gh CLI still unauthenticated in shell this run).
+Update 2026-12-07 (19:06 run): URL repair (a) verification pass 4 landed on branch `url-repair-fieldguide-verify2-2026-12-07`: reports/url-repair-fieldguide-verify4-2026-12-07.md; 0 of the remaining 10 searchable field-guide rows resolved (documented searches, no identity match; Lexi S. kept distinct from Lexi Noel); verified URLs stay 48/63, URL-less 15 (3 structural, 2 guide-barred, 10 awaiting). gh CLI still unauthenticated — PR listing GitHub-side unavailable; passes 1–4 remain branch-only, not on archive main.
 
 ## Branch-only — NOT on main until merged (the standing risk this index exists to close)
 | Branch | Adds | PR |
