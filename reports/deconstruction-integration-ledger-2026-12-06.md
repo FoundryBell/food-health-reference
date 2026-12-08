@@ -259,6 +259,23 @@ every live change screenshot-verified by Muse personally before it is reported.
       fetch and the live browser this run — not counted as opened).
       Block stays OPEN on (a)-verification for 24 rows, (b) bare
       domains, and GitHub-side PR listing.
+      — 2026-12-07 18:06 run: URL queue item (a) verification pass 2
+      DONE as a sub-part (report:
+      reports/url-repair-fieldguide-verify2-2026-12-07.md):
+      field-guide-index.csv verified URLs 39 -> 45 of 63, URL-less
+      24 -> 18, every new URL from a page opened first-hand this run
+      (Cuina Lab official site https://www.cuinalab.com/ via the
+      Fundacion Bankinter profile; identifying documents opened for
+      Giulia Biondi — MDPI article naming @bilanciamo, Stephanie
+      Grasso — Health Digest interview matching 2.1M/labels, Violette
+      Babocsay — Doctissimo, Andrea Filipponi — his own YouTube video,
+      Herve This — ckbk profile; no profile URL constructed from a
+      handle). 3DBioScience searched, not identifiable, left URL-less.
+      Remaining 18 = 3 structural + 2 guide-barred UNCONFIRMED + 13
+      awaiting a verification pass. GitHub-side PR listing re-checked
+      this run: gh CLI still unauthenticated in shell ("You are not
+      logged into any GitHub hosts"). Block stays OPEN on
+      (a)-verification for 18 rows and GitHub-side PR listing.
       — 2026-12-07 17:36 run: URL queue item (b) bare domains DONE as a
       resolution pass (report:
       reports/url-repair-bare-domains-2026-12-07.md): 6/19 viral-DB bare
