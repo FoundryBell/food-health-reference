@@ -259,6 +259,25 @@ every live change screenshot-verified by Muse personally before it is reported.
       fetch and the live browser this run — not counted as opened).
       Block stays OPEN on (a)-verification for 24 rows, (b) bare
       domains, and GitHub-side PR listing.
+      — 2026-12-07 18:36 run: URL queue item (a) verification pass 3
+      DONE as a sub-part (report:
+      reports/url-repair-fieldguide-verify3-2026-12-07.md):
+      field-guide-index.csv verified URLs 45 -> 48 of 63, URL-less
+      18 -> 15, every new URL from a page opened first-hand this run
+      (@human_science_hub TikTok garlic video — author confirmed on
+      the opened page; Lexi Noel Substack "Boycott the Yuka App"
+      matching her Yuka-oversimplification critique; Gida Dedektifi
+      via the Turkish Minute article matching the guide's
+      label-analysis + recently-restricted description; no profile
+      URL constructed from a handle). 10 rows searched and left
+      unresolved with reasons (3DBioScience, Ben Cavanie, Health
+      Mantra Ai, Emine Nur ERDEM, Deivison, Tang Lizhi, Pengpeng,
+      Yawei Health, Alyona Hangri, Lexi S.). Remaining 15 = 3
+      structural + 2 guide-barred UNCONFIRMED + 10 awaiting a
+      verification pass. GitHub-side PR listing re-checked this run:
+      gh CLI still unauthenticated in shell ("You are not logged
+      into any GitHub hosts"). Block stays OPEN on (a)-verification
+      for 15 rows and GitHub-side PR listing.
       — 2026-12-07 18:06 run: URL queue item (a) verification pass 2
       DONE as a sub-part (report:
       reports/url-repair-fieldguide-verify2-2026-12-07.md):
